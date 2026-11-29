@@ -1741,9 +1741,9 @@
     "checked_at": "2026-11-21T08:19:36+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rdDh1Y0dNa0hXNEk4blNNcFpxQUE0eGRvQ1V0UnpXeGVCOFlXT3IxUC1ER3BNaWtkdHZmWHRCUm5NN2k3MmJpOXJ3azJ4eGU1YmkwYw?oc=5": {
-    "fingerprint": "ddfb891a217da89a4b7bfdf8d309b039b4f147597a7c90d844b0707e5eee4812",
+    "fingerprint": "540af3a22c7126c4976d4bdbb77e62856a82692143ed58e0e77b6b889484fafe",
     "completed": true,
-    "checked_at": "2026-11-22T08:03:22+00:00"
+    "checked_at": "2026-11-29T08:49:28+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMidkFVX3lxTE5lY0xDeEVKZkJOZE5HMi1lNW1vcFhGc3pjem1sRkdaME8zRGpmVkRjNDBnUlVkUHVwbWRTbXdvQXdHUGtHLUxnOVNwUDBNd1l3Q1BiZ2N4S2JPUE1NaUpXXzNqSkZ0Ti1DWWUtbnh0UU1qRVNhVmc?oc=5": {
     "fingerprint": "004324a2331b7a77f1f2ee4fcc1d37f39e6ded91e2f23ffb5badf4061740d017",
@@ -1756,9 +1756,9 @@
     "checked_at": "2026-11-22T08:03:22+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vT2pwNE9xR2U3TTlfOUJtYkNWaURWVmZ0cXZzbmlrMWNxUHFtX3dGdWlmUjhRWXgxQmFRbVhNM1lDWmRhS0dXTEFlcmZHUThYb0lCZA?oc=5": {
-    "fingerprint": "7dc1f90f36606ef86dbbe6d4f296ce67786dce4fae640be95ab8dc6b11c2bcc9",
+    "fingerprint": "64677f278eb8244b7a707cebb1c6469111aa5d711a0184d4d8689be37fa45c91",
     "completed": true,
-    "checked_at": "2026-11-22T08:03:22+00:00"
+    "checked_at": "2026-11-29T08:49:28+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMia0FVX3lxTE9ER1l1b3JKdHpzYTdUSXo4N0lnWW9nc3I5blNIY3NBSDlKY0dSZ1gycEVCZ01nZVlxblNycFZXcFVhazBabVVyTW5SQzUyRjBfWnFQbGVzckR2cmR5SUFCY0hRZWZRQ0lSYlFz?oc=5": {
     "fingerprint": "b9d849c6e471faa6ce81712bab98372609b65560efa49d5a3471e6acf1a71955",
@@ -1827,9 +1827,8 @@
   },
   "openai-rss|https://openai.com/index/introducing-gpt-6-cyber": {
     "fingerprint": "eb23e89d15318b0c0569efab2a5b36879934cb381c796b2f575971878d257a12",
-    "completed": false,
-    "checked_at": "2026-11-29T06:01:09+00:00",
-    "pending_rechecks": 0
+    "completed": true,
+    "checked_at": "2026-11-29T08:49:28+00:00"
   },
   "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders": {
     "fingerprint": "3e2d0804ceb5e094fa0609ba54cc179f52a8c3f4c5be36f3057d2fba5ad3cc63",
@@ -1880,5 +1879,10 @@
     "fingerprint": "182e4dda087d85290d8df0a9c3b7b50f991aacc329b0a1024ef069a8f8e632fa",
     "completed": true,
     "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiVkFVX3lxTE5URUpHUnZkQjM3WURkR2dzMmpnWXg0cXJ4bTVqakRfMERCTWRmLUpob2pyaF9zSnRkUGxIMHhFNUZtMlR0b2hrUzFaMGU0N2RPbFN5ZWFR?oc=5": {
+    "fingerprint": "587411e50323f277d2edd05e27a0d478d6a6a8f5d2bed234220712d2bf6cd466",
+    "completed": true,
+    "checked_at": "2026-11-29T08:49:28+00:00"
   }
 }
