@@ -1590,12 +1590,12 @@
   {
     "id": "025c6065a8426119c01f",
     "vendor": "Google",
-    "model": "Gemini 4",
+    "model": "Gemini 4 Argon",
     "release_date": "2026-10-01",
     "published_at": "2026-09-30T20:00:00+00:00",
     "date_precision": "timestamp",
-    "date_note": "官方发布时间已换算为北京时间。",
-    "summary": "Google 发布 Gemini 4；官方将其定位为新一代或旗舰模型。",
+    "date_note": "沿用首次官方公告：页面标注 9 月 30 日，官方发布时间换算为北京时间 10 月 1 日；10 月 13 日是后续平台开放，不另计。",
+    "summary": "Google 发布 Gemini 4 Argon，用于复杂编程、知识工作及其他长程推理。",
     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
     "sources": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon"
@@ -1603,8 +1603,8 @@
     "milestone_reason": "官方明确宣告的新一代/旗舰模型；规则分 100",
     "reviewed_by": "rules-v1",
     "created_at": "2026-10-01T07:12:53+00:00",
-    "updated_at": "2026-10-01T07:12:53+00:00",
-    "sequence": 0,
+    "updated_at": "2026-11-29T05:59:22+00:00",
+    "sequence": 1,
     "status": "confirmed"
   },
   {
@@ -1655,6 +1655,28 @@
     "status": "confirmed"
   },
   {
+    "id": "5545554e69b44d8eb6dc",
+    "vendor": "Google",
+    "model": "Gemini 4 Carbon",
+    "release_date": "2026-11-11",
+    "published_at": "2026-11-10T16:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "official-article-and-rss",
+    "date_verified": true,
+    "date_note": "官方公告页面标注11 月 10 日；正文元数据与官方 RSS 的时间一致，已换算为北京时间。该时间是公告发布时间，不代表所有用户完成开放。",
+    "summary": "Google 开放 Gemini 4 Carbon，面向开发者和企业，着重长程编程与跨领域知识工作。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available"
+    ],
+    "milestone_reason": "官方定位为前沿型号；这次正式面向开发者和企业开放，10 月 28 日仅预告并面向特定合作方分批开放。",
+    "reviewed_by": "official-source-verification",
+    "created_at": "2026-11-29T05:59:22+00:00",
+    "updated_at": "2026-11-29T05:59:22+00:00",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
     "id": "55581ff99ca004ddbac2",
     "vendor": "阿里千问",
     "model": "Qwen4-Max",
@@ -1697,6 +1719,28 @@
     "reviewed_by": "Codex (authorized by xany7)",
     "created_at": "2026-11-18T14:03:19+00:00",
     "updated_at": "2026-11-18T14:03:19+00:00",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "867deed3788bcbbebd83",
+    "vendor": "Google",
+    "model": "Gemini 4 Neon",
+    "release_date": "2026-11-19",
+    "published_at": "2026-11-18T21:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "official-article-and-rss",
+    "date_verified": true,
+    "date_note": "官方公告页面标注11 月 18 日；正文元数据与官方 RSS 的时间一致，已换算为北京时间。该时间是公告发布时间，不代表所有用户完成开放。",
+    "summary": "Google 开始在 Gemini API 等渠道推出 Gemini 4 Neon，面向复杂推理和长程智能体工作。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+    "sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon"
+    ],
+    "milestone_reason": "独立官方公告确认标准型号开始公开推出，并列出复杂推理、长程智能体和生产代码能力；受邀的 cyber 变体不纳入。",
+    "reviewed_by": "official-source-verification",
+    "created_at": "2026-11-29T05:59:22+00:00",
+    "updated_at": "2026-11-29T05:59:22+00:00",
     "sequence": 0,
     "status": "confirmed"
   },

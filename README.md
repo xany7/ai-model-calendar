@@ -115,3 +115,8 @@ ICS 使用 RFC 5545 库生成：UTF-8、CRLF、75 字节折行、稳定 UID、�
 - [GitHub Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
 - [GitHub Actions schedule 限制](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 - [GitHub Actions 计费](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+
+### Google Models 与旧审核复核
+
+- Gemini Models 使用 Google 的分类 RSS 做发现，公告正文仍独立核验。区分 Gemini 4 Argon、Carbon、Hydrogen、Neon；Hydrogen 是效率定位型号，受邀的 Cyber Permissive 也不单独收录。Argon 更名保留原 ICS UID，后续渠道开放不产生新事件。
+- 驳回后，只有此前未审过的官方网址提供达到自动收录阈值的正式发布证据，才重新进入人工审核；不会因为新抓一次、次级报道或同一来源重播而重开，也不会绕过人工审核自动发布。原决定保留在 `prior_rejection`。

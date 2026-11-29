@@ -21,7 +21,7 @@ VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之
 PATTERNS = {
  'OpenAI': r'\b(?:GPT[ -]?\d+(?:\.\d+)*(?:[ -](?:Astra|Sol|Codex))?|OpenAI\s+o\d+)\b',
  'Anthropic': r'\bClaude\s+(?:(?:Opus|Sonnet|Haiku|Fable|Mythos)\s+)?\d+(?:\.\d+)*\b',
- 'Google': r'\bGemini[ -]?\d+(?:\.\d+)*(?:\s+(?:Flash(?:\s+Cyber)?|Pro|Deep Think))?\b',
+ 'Google': r'\bGemini[ -]?\d+(?:\.\d+)*(?:[ -]+(?:Argon|Carbon|Hydrogen|Neon)(?:[ -]+Cyber[ -]+Permissive)?|\s+(?:Flash(?:\s+Cyber)?|Pro|Deep Think))?\b',
  'xAI': r'\bGrok[ -]?\d+(?:\.\d+)*\b',
  'DeepSeek': r'(?<![A-Za-z0-9])DeepSeek[ -]?(?:V|R)\d+(?:\.\d+)*(?:[ -](?:Exp|Flash|Pro))?(?![A-Za-z0-9]|\.\d)',
  '阿里千问': r'\bQwen[ -]?\d+(?:\.\d+)*(?:-(?:Coder|Max(?:-Thinking|-Preview)?|Flash-Next))?\b',
@@ -44,7 +44,7 @@ def read(name, default=None):
 def write(name, data):
  p=ROOT/'data'/name; p.parent.mkdir(exist_ok=True)
  tmp=p.with_suffix('.tmp'); tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n'); tmp.replace(p)
-def clean(value): return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',str(value)).translate(str.maketrans('‑–—','---'))).strip()
+def clean(value): return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',str(value)).translate(str.maketrans('‐‑–—','----'))).strip()
 def canonical_url(url):
  p=urlsplit(url)
  query=urlencode([(k,v) for k,v in parse_qsl(p.query) if k not in ('fbclid','gclid') and not k.startswith('utm_')])
@@ -67,6 +67,9 @@ def identify(title, vendor=None):
    # Audience, money and percentage figures are not model versions. Check the
    # whole numeric token so the regex cannot backtrack from 4.19亿 to 4.1.
    if v=='字节豆包' and re.match(r'\s*(?:[万亿千百%％]|(?:million|billion)(?![A-Za-z]))',title[m.end():],re.I):continue
+   if v=='Google':
+    named=re.fullmatch(r'Gemini[ -]?(\d+(?:\.\d+)*?)[ -]+(Argon|Carbon|Hydrogen|Neon)([ -]+Cyber[ -]+Permissive)?',m.group(),re.I)
+    if named:return v,f'Gemini {named[1]} {named[2].title()}'+(' Cyber Permissive' if named[3] else '')
    return v,m.group()
  return vendor,None
 
@@ -240,6 +243,11 @@ def classify(item, source, today):
    return {'status':'pending','model':title[:110],'vendor':vendor,'score':40,'title_announcement':False,'reasons':['未知命名：需确认是否为通用旗舰模型及规范模型名。'],'release_date':day,'published_at':stamp,'date_precision':precision}
   return None
  if EXCLUDE.search(title):return None
+ # Distinguish openly available frontier models from special-access cyber
+ # variants and the standalone efficiency model, which are out of scope.
+ if vendor=='Google' and (model=='Gemini 4 Hydrogen' or model.endswith(' Cyber Permissive')
+                          or re.search(r'\bGemini[ -]?\d+(?:\.\d+)*[ -]+Live\b',title,re.I)):
+  return None
  # Speech-only, small and efficiency variants are outside this flagship calendar.
  if vendor=='小米 MiMo' and re.search(r'\bMiMo[ -](?:\d+B|V\d+(?:\.\d+)*[ -](?:TTS|ASR|Flash|Pro-Ultraspeed))\b',model,re.I):return None
  text=title+' '+item.get('text','')[:2500]
@@ -278,12 +286,29 @@ def candidate_rank(candidate):
  """Prefer the model's own announcement over later integrations and case studies."""
  return (int(bool(candidate.get('title_announcement'))), candidate.get('score',0))
 
+def stronger_rejection_evidence(old, result, source, evidence):
+ # One corroborated release announcement can reopen review, never publish
+ # through a rejection. A cosmetic update, news, or the same source seen
+ # again is not a fresh decision.
+ if old['status']!='rejected' or not source['official'] or result['status']!='published':
+  return False
+ if old.get('review_required'):
+  return False
+ previous={canonical_url(old['source_url']),*(canonical_url(e['url']) for e in old.get('evidence',[])),
+           *(canonical_url(url) for url in old.get('reviewed_sources',[]))}
+ return evidence['url'] not in previous
+
+def event_model_keys(events):
+ # Published UIDs may predate corrected names; protect both release UID and
+ # normalized model identity so the next crawl cannot emit a duplicate.
+ return {key for event in events for key in (event['id'],model_key(event['vendor'],event['model']))}
+
 def collect():
  config=read('service.json');
  if not config['enabled']:print('Service offline: collection skipped.');return
  start=now(); today=datetime.now(CST).date(); cutoff=today-timedelta(days=config['lookback_days'])
  sources=read('sources.json'); events=read('events.json',[]); candidates=read('candidates.json',[])
- state=read('state.json',{}); previous=read('health.json',{}); known={e['id'] for e in events}
+ state=read('state.json',{}); previous=read('health.json',{}); known=event_model_keys(events)
  by_id={c['id']:c for c in candidates}; health=[]; stats={'published':0,'pending':0,'duplicates':0}
  def one(source):
   try:return source,discover(source),None
@@ -347,32 +372,38 @@ def collect():
    key=model_key(result['vendor'],result['model'])
    if key in known:entry['completed']=True;stats['duplicates']+=1;continue
    old=by_id.get(key)
-   if old and old['status'] in ('rejected','approved'):entry['completed']=True;continue
+   evidence={'url':url,'title':item['title'][:250],'official':source['official'],'source_id':source['id'],
+             'raw_date':item.get('raw_date'),'date_provenance':item.get('date_provenance'),'date_verified':item.get('date_verified',False),'sha256':hashlib.sha256(item.get('text','').encode()).hexdigest(),
+             'excerpt':item.get('text','')[:320],'checked_at':start}
+   reopen=bool(old and stronger_rejection_evidence(old,result,source,evidence))
+   if old and old['status'] in ('rejected','approved') and not reopen:entry['completed']=True;continue
    if source['official']:
     entry.update(completed=False,pending_rechecks=rechecks)
    # Keep conflicting official dates for review, never silently overwrite them.
    conflict=old and old.get('release_date') and result['release_date'] and old['release_date']!=result['release_date'] and old.get('official') and source['official'] and old['score']>=75 and result['score']>=75
-   evidence={'url':url,'title':item['title'][:250],'official':source['official'],'source_id':source['id'],
-             'raw_date':item.get('raw_date'),'date_provenance':item.get('date_provenance'),'date_verified':item.get('date_verified',False),'sha256':hashlib.sha256(item.get('text','').encode()).hexdigest(),
-             'excerpt':item.get('text','')[:320],'checked_at':start}
    candidate={**result,'id':key,'official':source['official'],'source_url':url,'source_title':item['title'][:250],
               'summary':f"{result['vendor']} 发布 {result['model']}；"+("官方将其定位为新一代或旗舰模型。" if MILESTONE.search(item.get('text','')[:2500]) else '具体里程碑意义待审核。'),
               'first_seen':old['first_seen'] if old else start,'last_seen':start,'evidence':(old.get('evidence',[]) if old else [])}
    # A deferred review remains inspectable when fresh official evidence arrives.
    if old:
-    for field in ('reviewed_at','reviewed_by','decision_reason','reviewed_sources'):
+    for field in ('reviewed_at','reviewed_by','decision_reason','reviewed_sources','review_required','prior_rejection'):
      if field in old:candidate[field]=old[field]
    candidate['evidence']=[e for e in candidate['evidence'] if e['url']!=url]+[evidence]
    if old and old.get('official') and not source['official']:
     old['evidence']=candidate['evidence'];old['last_seen']=start;continue
-   if old and old.get('official')==source['official'] and candidate_rank(old)>candidate_rank(candidate):
+   if old and not reopen and old.get('official')==source['official'] and candidate_rank(old)>candidate_rank(candidate):
     old['evidence']=candidate['evidence'];old['last_seen']=start;continue
+   if reopen:
+    candidate['review_required']=True
+    candidate['prior_rejection']={k:old[k] for k in ('reviewed_at','reviewed_by','decision_reason','source_url') if k in old}
+   if candidate.get('review_required'):
+    candidate['status']='pending';candidate['reasons'].append('新的一手正式发布证据，原驳回保留，须重新人工审核。')
    if conflict:
     candidate['status']='pending';candidate['reasons'].append('多个官方来源日期冲突，须人工核实。')
    if candidate['status']=='published' and config['auto_publish']:
     event=event_from_candidate(candidate,'rules-v2-date-only',start)
     events.append(event);known.add(key);candidate['status']='approved';stats['published']+=1
-   else:candidate['status']='pending';stats['pending']+=int(not old)
+   else:candidate['status']='pending';stats['pending']+=int(not old or reopen)
    if source['official']:
     entry['completed']=candidate['status']=='approved'
    by_id[key]=candidate
@@ -403,6 +434,7 @@ def review():
  c=next((c for c in candidates if c['id']==ident and c['status']=='pending'),None)
  if not c:raise ValueError('Pending candidate ID not found')
  if action=='reject':
+  c.pop('review_required',None)
   c['status']='rejected';c['decision_reason']=os.environ.get('REVIEW_REASON','不符合收录范围')
  elif action=='approve':
   day=os.environ.get('RELEASE_DATE','').strip(); date.fromisoformat(day)
@@ -430,8 +462,9 @@ def review():
   c['reviewed_sources']=[url];c['date_verified']=True
   c['date_provenance']='manual-official-review'
   event_id=model_key(c['vendor'],c['model'])
-  if any(e['id']==event_id for e in events):raise ValueError('Model already exists; edit its event to correct it')
+  if event_id in event_model_keys(events):raise ValueError('Model already exists; edit its event to correct it')
   events.append(event_from_candidate({**c,'id':event_id},os.getenv('GITHUB_ACTOR','maintainer'),now()))
+  c.pop('review_required',None)
   c['event_id']=event_id;c['status']='approved'
  else:raise ValueError('Unknown review action')
  c['reviewed_at']=now();c['reviewed_by']=os.getenv('GITHUB_ACTOR','maintainer')

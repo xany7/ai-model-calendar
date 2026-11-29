@@ -35,13 +35,12 @@
   {
     "id": "google-models",
     "vendor": "Google",
-    "kind": "links",
+    "kind": "rss",
     "official": true,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
     "domains": [
       "blog.google"
-    ],
-    "path_pattern": "/gemini-models/[^/]+/?$"
+    ]
   },
   {
     "id": "xai-news",

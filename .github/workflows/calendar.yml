@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -52,13 +53,32 @@ jobs:
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5.0.0
+        id: upload
         with:
           path: site
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Confirm exact Pages artifact before publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          test -n "$ARTIFACT_ID"
+          for delay in 2 4 8 16 20; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME" \
+              | jq -e --arg id "$ARTIFACT_ID" --arg name "$ARTIFACT_NAME" \
+                '.artifacts | map(select(.name == $name and .expired == false)) | length == 1 and (.[0].id | tostring) == $id' >/dev/null; then
+              echo "Confirmed Pages artifact $ARTIFACT_ID ($ARTIFACT_NAME)"
+              exit 0
+            fi
+          done
+          echo "::error::Exact Pages artifact was not visible within the readiness window"
+          exit 1
       - name: Publish fixed subscription URL
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
         with:
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Run summary and degraded-source alert

@@ -163,3 +163,37 @@ def test_real_versions_still_match(name):
 
 def test_statistical_match_does_not_hide_a_later_real_version():
     assert app.identify('豆包4.19亿用户，Seed2.1正式发布', '字节豆包') == ('字节豆包', 'Seed2.1')
+
+
+def test_fresh_official_evidence_reopens_rejection_without_auto_approval(repo, monkeypatch):
+    row, calls, body, clock = repo
+    prior = 'https://openai.com/index/old-gpt-7-reference'
+    seed_pending({**row, 'url': prior}, status='rejected', reviewed_by='human',
+                 reviewed_at='2026-10-20', decision_reason='No official release evidence')
+    body[0] = body[0].replace('<main>', '<meta property="article:published_time" content="2026-10-23"><main>')
+    app.collect()
+    c = app.read('candidates.json')[0]
+    assert c['status'] == 'pending' and c['review_required']
+    assert c['prior_rejection']['decision_reason'] == 'No official release evidence'
+    assert c['prior_rejection']['source_url'] == prior
+    assert c['evidence'][-1]['url'] == row['url']
+    assert not app.read('events.json')
+    clock[0] += timedelta(days=2)
+    app.collect()
+    assert app.read('candidates.json')[0]['status'] == 'pending'
+    assert not app.read('events.json')
+
+
+@pytest.mark.parametrize('official,prior_url,with_date',[
+    (False, 'https://openai.com/index/old', True),
+    (True, 'https://openai.com/index/gpt-7', True),
+    (True, 'https://openai.com/index/old', False),
+])
+def test_rejection_not_reopened_by_news_replay_or_unverified_date(repo,official,prior_url,with_date):
+    row, calls, body, clock = repo
+    seed_pending({**row, 'url': prior_url}, status='rejected', decision_reason='Reviewed')
+    app.write('sources.json', [{**SOURCE,'official':official}])
+    if with_date:body[0]=body[0].replace('<main>','<meta property="article:published_time" content="2026-10-23"><main>')
+    app.collect()
+    assert app.read('candidates.json')[0]['status']=='rejected'
+    assert not app.read('events.json')
