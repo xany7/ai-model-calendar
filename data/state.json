@@ -1706,9 +1706,9 @@
     "checked_at": "2026-11-17T09:15:56+00:00"
   },
   "openai-rss|https://openai.com/index/introducing-gpt-6-2-astra-sol": {
-    "fingerprint": "18b7a4f3f7aebde5952a0888638137077630ac4ee7b12ba3a6cc5ac357e4e1c4",
+    "fingerprint": "73bfca57b40c35384e7b2f85a4544157a12120e1379df035e91d57ef52c0579f",
     "completed": true,
-    "checked_at": "2026-11-19T08:51:20+00:00"
+    "checked_at": "2026-11-29T06:01:09+00:00"
   },
   "openai-rss|https://openai.com/index/introducing-chatgpt-for-sales": {
     "fingerprint": "003d51727165cfd8e1193749349b45f907ef0d68ca03e76c94f287cbb59b724f",
@@ -1824,5 +1824,61 @@
     "fingerprint": "19de5b8c7317ad11d710e8b766bf208381eab5858176fe3d0c6dd1208c579a03",
     "completed": true,
     "checked_at": "2026-11-27T09:42:52+00:00"
+  },
+  "openai-rss|https://openai.com/index/introducing-gpt-6-cyber": {
+    "fingerprint": "eb23e89d15318b0c0569efab2a5b36879934cb381c796b2f575971878d257a12",
+    "completed": false,
+    "checked_at": "2026-11-29T06:01:09+00:00",
+    "pending_rechecks": 0
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders": {
+    "fingerprint": "3e2d0804ceb5e094fa0609ba54cc179f52a8c3f4c5be36f3057d2fba5ad3cc63",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders": {
+    "fingerprint": "650afb287583d6e27c94d1e54dde6a4fe3eba723904922241869e7ee44d938ab",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon": {
+    "fingerprint": "b7edc64f6018500f5fd07a0e0e07b6e0bb35f3edd066b1a1d5e82dffbbdf6e55",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade": {
+    "fingerprint": "e98df24b89ec98b293b050fef1dbb19bca6481583f77aa026f03b1ec3036384f",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen": {
+    "fingerprint": "2859e8f82c6ef3e5cb0cf077ca303fa631925657abac94882f235718706adfe1",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen": {
+    "fingerprint": "9c399a2288a75774d78c2734fb6b86f3b7f37f969cbc6f4465fddf3b403ac4ee",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark": {
+    "fingerprint": "9da63993e53237f5eb11002f86434822bcb444f48af882e64cb001848900ba8c",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available": {
+    "fingerprint": "a57cf0e9235dda30770d5a5271c45920417d0d04145d16cac195e555f329e349",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026": {
+    "fingerprint": "173365c28f885908d6423f7d1619b31eb68fc665ea4f235ad8b7433ecf7b83e0",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
+  },
+  "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon": {
+    "fingerprint": "182e4dda087d85290d8df0a9c3b7b50f991aacc329b0a1024ef069a8f8e632fa",
+    "completed": true,
+    "checked_at": "2026-11-29T06:01:09+00:00"
   }
 }
