@@ -1415,16 +1415,16 @@
     "important_minor": false,
     "title_announcement": true,
     "reasons": [],
-    "release_date": "2026-10-01",
-    "published_at": "2026-09-30T20:00:00+00:00",
+    "release_date": "2026-10-14",
+    "published_at": "2026-10-13T16:00:00+00:00",
     "date_precision": "timestamp",
     "id": "025c6065a8426119c01f",
     "official": true,
-    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "source_title": "Gemini 4 Argon: our next era of frontier intelligence",
-    "summary": "Google 发布 Gemini 4 Argon，用于复杂编程、知识工作及其他长程推理。",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+    "source_title": "Gemini 4 Argon: Built to solve your hardest problems",
+    "summary": "Google 开始向开发者和企业公开提供 Gemini 4 Argon，面向复杂编程、跨领域知识工作及长程推理。",
     "first_seen": "2026-10-01T07:12:53+00:00",
-    "last_seen": "2026-10-01T07:12:53+00:00",
+    "last_seen": "2026-11-29T06:03:36+00:00",
     "evidence": [
       {
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
@@ -1435,8 +1435,30 @@
         "sha256": "5dc0a8f4e82eb409fa6d3eb8923e0cf9d2dd9495d0427ef347adb25d2318d88b",
         "excerpt": "Gemini 4 Argon: our next era of frontier intelligence Sep 30, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini 4 Argon delivers frontier performance in complex workflows across real-world software engineering, enterprise knowledge work like legal and finance, and cybersecurity defense. Koray Kavukcuoglu SVP, Google",
         "checked_at": "2026-10-01T07:12:53+00:00"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+        "title": "Gemini 4 Argon: Built to solve your hardest problems",
+        "official": true,
+        "source_id": "google-models",
+        "raw_date": "2026-10-13T16:00:00+00:00",
+        "date_provenance": "official-article-and-rss",
+        "date_verified": true,
+        "sha256": "90d2d23c9e8379aecf4911c4a042cc674b49804649f00273fdb9aa3578d43484",
+        "excerpt": "Gemini 4 Argon: Built to solve your hardest problems Oct 13, 2026 | x.com Facebook LinkedIn Mail Copy link We’re giving developers, enterprises, scientists, and consumers access to our latest frontier model. Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy li",
+        "checked_at": "2026-11-29T06:03:36+00:00"
       }
-    ]
+    ],
+    "date_note": "官方面向开发者与企业全面开放的公告页面标注 10 月 13 日，正文元数据与官方 RSS 时间均为 16:00 UTC，即北京时间 10 月 14 日 00:00。9 月 30 日发布的预告及 10 月 1 日起的受邀开放均不计作公开首发。",
+    "date_verified": true,
+    "date_provenance": "official-article-and-rss",
+    "reviewed_sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon"
+    ],
+    "event_id": "025c6065a8426119c01f",
+    "reviewed_at": "2026-11-29T06:03:36+00:00",
+    "reviewed_by": "official-source-verification"
   },
   {
     "status": "approved",
