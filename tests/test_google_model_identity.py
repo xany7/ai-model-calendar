@@ -44,3 +44,14 @@ def test_corrected_legacy_argon_uid_cannot_duplicate_on_collect_or_manual_review
     with pytest.raises(ValueError, match='already exists'):
         app.review()
     assert [e['id'] for e in app.read('events.json')]==[legacy_uid]
+
+
+@pytest.mark.parametrize('name', ['GPT-6 Cyber','GPT-6-Cyber'])
+def test_openai_specialized_cyber_never_reopens_general_gpt6(name):
+    title = name+': Advancing the frontier of aligned cybersecurity agents'
+    vendor,model=app.identify(title,'OpenAI')
+    assert vendor=='OpenAI' and model==name
+    assert app.model_key(vendor,model)!=app.model_key(vendor,'GPT-6')
+    assert app.classify({'title':title,'text':'New flagship available now.',
+                         'raw_date':'2026-11-05','date_verified':True,'detail_verified':True},
+                        {'vendor':'OpenAI','official':True},date(2026,11,29)) is None

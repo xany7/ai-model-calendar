@@ -19,7 +19,7 @@ CST = ZoneInfo('Asia/Shanghai')
 PENDING_RECHECK_LIMIT = 3
 VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之暗面 Kimi','智谱 GLM','字节豆包','小米 MiMo']
 PATTERNS = {
- 'OpenAI': r'\b(?:GPT[ -]?\d+(?:\.\d+)*(?:[ -](?:Astra|Sol|Codex))?|OpenAI\s+o\d+)\b',
+ 'OpenAI': r'\b(?:GPT[ -]?\d+(?:\.\d+)*(?:[ -](?:Astra|Sol|Codex|Cyber))?|OpenAI\s+o\d+)\b',
  'Anthropic': r'\bClaude\s+(?:(?:Opus|Sonnet|Haiku|Fable|Mythos)\s+)?\d+(?:\.\d+)*\b',
  'Google': r'\bGemini[ -]?\d+(?:\.\d+)*(?:[ -]+(?:Argon|Carbon|Hydrogen|Neon)(?:[ -]+Cyber[ -]+Permissive)?|\s+(?:Flash(?:\s+Cyber)?|Pro|Deep Think))?\b',
  'xAI': r'\bGrok[ -]?\d+(?:\.\d+)*\b',
@@ -243,6 +243,7 @@ def classify(item, source, today):
    return {'status':'pending','model':title[:110],'vendor':vendor,'score':40,'title_announcement':False,'reasons':['未知命名：需确认是否为通用旗舰模型及规范模型名。'],'release_date':day,'published_at':stamp,'date_precision':precision}
   return None
  if EXCLUDE.search(title):return None
+ if vendor=='OpenAI' and re.search(r'[ -]Cyber$',model,re.I):return None
  # Distinguish openly available frontier models from special-access cyber
  # variants and the standalone efficiency model, which are out of scope.
  if vendor=='Google' and (model=='Gemini 4 Hydrogen' or model.endswith(' Cyber Permissive')
