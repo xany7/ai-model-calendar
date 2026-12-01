@@ -1426,9 +1426,9 @@
     "checked_at": "2026-11-22T08:03:22+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcXdrVDREQ05pYUZXNFZrUWR6Wnc2eGFPdnlKZUV5aXNVNDJGbDRpVnFHWFFORkQ5SHY2cnZnT2JsdXh1Rzc2X0trazJkWG8?oc=5": {
-    "fingerprint": "159c326e06322e0a00fcbf196a1f392f8462a20dba5311e77ca4c2f8617702f5",
+    "fingerprint": "a6a544a356959781a07f3e1987bd7b659f4a68483945018758ea0f5aade794cd",
     "completed": true,
-    "checked_at": "2026-10-26T06:19:28+00:00"
+    "checked_at": "2026-12-01T17:26:53+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XN2t1dFo5U3BsUG45VmY2dTNuS2tmdG10UnhKbW1DR2FlZjdYY3ByXzNZMW1HNlZBaS05di03SGJ3WGlGeGxWRjFZVGRMalhTYndkY0dHRzV5N3VBbEtjYjlEMHdvOWVT?oc=5": {
     "fingerprint": "785a53f3054e393bb89b5412b7fe21ee1ee64fe1b123f7137af1dbf10754e37e",
@@ -1701,9 +1701,9 @@
     "checked_at": "2026-11-27T09:42:52+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiakFVX3lxTFBfME1kYzFEdjlUMGZGSVowYW83SGNqa21hYkJtUlVoLTFrLUFBQjk1dnFTZ21CWGVZTE1oSHdZOGE4Mm5jdnQ2V2VnUGpka0dWMmJ5eldHaEJVeGpTM0tFTmJHOWVLMWRGRkE?oc=5": {
-    "fingerprint": "e4a2a4c0e1174a90a88b1c054d98841667be8797ea0c442adc3b8a8dcd8ac012",
+    "fingerprint": "39a68ec1952321de79f6f6c1e25bffe41233c95122f6bf9813993c613801b9b1",
     "completed": true,
-    "checked_at": "2026-11-17T09:15:56+00:00"
+    "checked_at": "2026-12-01T17:26:53+00:00"
   },
   "openai-rss|https://openai.com/index/introducing-gpt-6-2-astra-sol": {
     "fingerprint": "73bfca57b40c35384e7b2f85a4544157a12120e1379df035e91d57ef52c0579f",
@@ -1884,5 +1884,15 @@
     "fingerprint": "587411e50323f277d2edd05e27a0d478d6a6a8f5d2bed234220712d2bf6cd466",
     "completed": true,
     "checked_at": "2026-11-29T08:49:28+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMickFVX3lxTE1VSkRNQnlVRFhtVDY0d041clNNUE1zVkt6YmluQnIzcFF3RW9VekVadUFwN1Zva2owS0FESTlGLU1RSjhPV1o5RnVvZUNiQnBVTnhxcnRuS0pwQ2I4U2Ric0k4ZERBZWU0b0piYWdLUEJFUQ?oc=5": {
+    "fingerprint": "c84b7babc944e17bd4422a407ed12b9d22e116bf11d92a09be5020ee1d3cb56b",
+    "completed": true,
+    "checked_at": "2026-12-01T17:26:53+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zRDY5M09BcFByRnROekdvb1lPcThPNVI4Q2kwZktSandzTjVGVEwydzNpRGJGRWJKeXlSdm03X2VMd240cU1sMWR4Vm41cWoyR1VjY3kwYkVSTHZmd1duaV9uQTRBZw?oc=5": {
+    "fingerprint": "64630e824b1d471e2854e6f56cc1bfa8fd43abd2a9c30982ee39031440611c50",
+    "completed": true,
+    "checked_at": "2026-12-01T17:26:53+00:00"
   }
 }
