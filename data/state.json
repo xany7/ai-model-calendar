@@ -1894,5 +1894,25 @@
     "fingerprint": "64630e824b1d471e2854e6f56cc1bfa8fd43abd2a9c30982ee39031440611c50",
     "completed": true,
     "checked_at": "2026-12-01T17:26:53+00:00"
+  },
+  "xai-news|https://spacexsi.com/news/grok-4-7": {
+    "fingerprint": "aec6e6c2fdd8691d25149a4e121442b7d26058489bdf0809153a481d722d8953",
+    "completed": true,
+    "checked_at": "2026-12-02T01:08:03+00:00"
+  },
+  "xai-news|https://spacexsi.com/news/partnernetworkannouncement": {
+    "fingerprint": "ae4b9dad84354aa1d7ba282150bc1e5ed9037829d89fe103a4bb964fdd575156",
+    "completed": true,
+    "checked_at": "2026-12-02T01:08:03+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMib0FVX3lxTE1Yekt1am53cDVKYzV4Zl9TdU9Ib1h6RmFoc29TdE5KVXIzYmpfc0FkUGRITzdCTTh3LTdMQ3UtSk5wMGJQRlN0N19LUDN0OVZWa0ZET1NPT2J6S0U4dExQNi1pQk05Y1RPWHJreUN6WQ?oc=5": {
+    "fingerprint": "bb71f977c15be2ab3a6f6075f09cb25db6a41e37231633e4d8f30e8e0a6ce412",
+    "completed": true,
+    "checked_at": "2026-12-02T01:08:03+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMickFVX3lxTFA4eGRjNVJyYW9hNl9FcG5oVkVOem9uaXAzU0o0ME5LZk8zaGExVzNaNUlNRk9VTWxHQVNmV2lzOHlYRjZCUFQ1bklVdDlqd3BSNFpIbTlxbWV2cWNYVUxUbFFpUDNKV0RfUXNlek5YYjN3UQ?oc=5": {
+    "fingerprint": "d0fec9d999dd8c4104815a2cfd5ead101c409f33fa9a5730d69ab876df7f1982",
+    "completed": true,
+    "checked_at": "2026-12-02T01:08:03+00:00"
   }
 }
