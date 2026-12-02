@@ -139,3 +139,31 @@ def test_collect_preserves_events_and_source_failure_then_deduplicates(tmp_path,
     with pytest.raises(SystemExit) as exc:
         runpy.run_path(str(Path(__file__).parents[1] / 'scripts/run_summary.py'))
     assert exc.value.code == 1
+
+
+def test_xai_news_uses_canonical_site_without_changing_grok_identity(monkeypatch):
+    source = next(s for s in app.read('sources.json') if s['id'] == 'xai-news')
+    raw = """
+        <main>
+          <a href="/news/grok-4-7" aria-label="Read post: Introducing Grok 4.7"></a>
+          <a href="https://x.ai/news/grok-4-6">Introducing Grok 4.6</a>
+          <a href="https://untrusted.example/news/grok-999">Introducing Grok 999</a>
+        </main>
+    """
+    calls = []
+
+    def fetch(url):
+        calls.append(url)
+        return raw, 'https://spacexsi.com/news'
+
+    monkeypatch.setattr(app, 'fetch', fetch)
+    rows = app.discover(source)
+    assert calls == ['https://spacexsi.com/news']
+    assert [r['url'] for r in rows] == [
+        'https://spacexsi.com/news/grok-4-7',
+        'https://x.ai/news/grok-4-6',
+    ]
+    vendor, model = app.identify(rows[0]['title'], source['vendor'])
+    existing = next(e for e in app.read('events.json') if e['model'] == 'Grok 4.7' and e['vendor'] == 'xAI')
+    assert app.model_key(vendor, model) == existing['id'] == '4aa17df9488756fcc680'
+    assert existing['release_date'] == '2026-09-21'

@@ -47,8 +47,9 @@
     "vendor": "xAI",
     "kind": "links",
     "official": true,
-    "url": "https://x.ai/news",
+    "url": "https://spacexsi.com/news",
     "domains": [
+      "spacexsi.com",
       "x.ai"
     ],
     "path_pattern": "/news/[^/]+"
