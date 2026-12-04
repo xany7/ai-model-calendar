@@ -1,5 +1,39 @@
 [
   {
+    "status": "pending",
+    "model": "Introducing mid-conversation instructions in the Gemini API",
+    "vendor": "Google",
+    "score": 40,
+    "title_announcement": false,
+    "reasons": [
+      "未知命名：需确认是否为通用旗舰模型及规范模型名。"
+    ],
+    "release_date": "2026-12-04",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "date_precision": "timestamp",
+    "id": "954f140ed379e6a2516a",
+    "official": true,
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "source_title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Google 发布 Introducing mid-conversation instructions in the Gemini API；具体里程碑意义待审核。",
+    "first_seen": "2026-12-04T02:01:53+00:00",
+    "last_seen": "2026-12-04T02:01:53+00:00",
+    "evidence": [
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "official": true,
+        "source_id": "google-ai",
+        "raw_date": "2026-12-03T18:00:00+00:00",
+        "date_provenance": "official-article",
+        "date_verified": true,
+        "sha256": "f49c02b5748683750df17fbdb6d2563b7fabb0500359d149d73a88f963bbd1bf",
+        "excerpt": "Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Clou",
+        "checked_at": "2026-12-04T02:01:53+00:00"
+      }
+    ]
+  },
+  {
     "id": "5545554e69b44d8eb6dc",
     "vendor": "Google",
     "model": "Gemini 4 Carbon",
@@ -1112,7 +1146,7 @@
       "正文未验证或只有目录/仓库信息。"
     ],
     "release_date": "2026-11-25",
-    "published_at": "2026-11-25T14:06:00+00:00",
+    "published_at": "2026-11-25T08:00:00+00:00",
     "date_precision": "timestamp",
     "date_provenance": "news-rss",
     "date_verified": false,
@@ -1122,7 +1156,7 @@
     "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
     "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-11-26T09:36:56+00:00",
+    "last_seen": "2026-12-04T02:01:53+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1273,12 +1307,12 @@
         "title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
         "official": false,
         "source_id": "china-news-discovery",
-        "raw_date": "Wed, 25 Nov 2026 14:06:00 GMT",
+        "raw_date": "Wed, 25 Nov 2026 08:00:00 GMT",
         "date_provenance": "news-rss",
         "date_verified": false,
         "sha256": "33b86f2915f45fcba5a776685659c96318208b3784d386a55de022fb167da674",
         "excerpt": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 驱动之家",
-        "checked_at": "2026-11-26T09:36:56+00:00"
+        "checked_at": "2026-12-04T02:01:53+00:00"
       }
     ],
     "reviewed_at": "2026-10-26T07:59:31+00:00",
