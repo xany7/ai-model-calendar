@@ -1786,9 +1786,9 @@
     "checked_at": "2026-11-27T09:42:52+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xWGo0MEJnOXVYVFVnWHpmVVp4TDhSYlpxLTF3dHI5VHdPTHpKX2hFRFBkaDFZcEJSbTBvMmVGZ2dzcUlBNWZEVVFRT1BKMHM3SFNPWXBKSzUyNzBlWlFmdGhOdWdVUQ?oc=5": {
-    "fingerprint": "10252019ab551bd50ba59271ed6c6029c9a841c9857dced8bc367393d9777299",
+    "fingerprint": "88c45dc16be2554c909fd0ba85998fc7f73626828f158bff2a9e3bc2cf3c4eb5",
     "completed": true,
-    "checked_at": "2026-11-23T09:10:03+00:00"
+    "checked_at": "2026-12-05T09:09:44+00:00"
   },
   "openai-rss|https://openai.com/index/introducing-shirudo": {
     "fingerprint": "67c83214d865a3178db55541a3f4a3aeb4964128552d90ce738420419e0cb284",
@@ -1971,5 +1971,15 @@
     "fingerprint": "85ea571fee279dbae2a7adfcf457876e63728ba7d0a4d24f09e85759d2733870",
     "completed": true,
     "checked_at": "2026-12-05T03:04:54+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMibkFVX3lxTE9GaGVHd2Fra2gxMHg2RVd5S0dFbkt4c1ZDOWtiem51djE2VkZJbzRGWDFtTXYxaHhMaVRTX1JIN2lZcVVEUHZYWjlPdlBnS0RiOWFKNFBON1c5Y2ZNaGhYVDh3SnhyV3MydUpxRU1n?oc=5": {
+    "fingerprint": "2dd1c2846043a73f68ad67a440427484aeac8fdafeae5cd93195dec31fd9ffea",
+    "completed": true,
+    "checked_at": "2026-12-05T09:09:44+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNHJnVG10QnBKbnBGWXFreHJyUElwcUJCa0hKcXRjTHdHckVaT0ZqRFdncUJWMzZpQ1ZXQ2pVeU01VFB3MlE4MFZHdFNjNnc5RXF1YTFnU1JSRlMydlZ2bTZib2RZZmc?oc=5": {
+    "fingerprint": "dcb9613d90181ea6420883bf5237e32e02b1e064a61c2813a5dcc575694de71c",
+    "completed": true,
+    "checked_at": "2026-12-05T09:09:44+00:00"
   }
 }

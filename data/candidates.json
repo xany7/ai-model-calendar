@@ -1,6 +1,47 @@
 [
   {
     "status": "pending",
+    "model": "Grok 4.8",
+    "vendor": "xAI",
+    "score": 30,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [
+      "需确认旗舰级或里程碑意义。",
+      "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
+      "发布日期未核实；需确认官方日期口径。",
+      "新闻仅作发现线索，必须补充官方来源。",
+      "正文未验证或只有目录/仓库信息。"
+    ],
+    "release_date": "2026-12-04",
+    "published_at": "2026-12-04T07:33:49+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "news-rss",
+    "date_verified": false,
+    "id": "4c9adadf7675594f69c7",
+    "official": false,
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNHJnVG10QnBKbnBGWXFreHJyUElwcUJCa0hKcXRjTHdHckVaT0ZqRFdncUJWMzZpQ1ZXQ2pVeU01VFB3MlE4MFZHdFNjNnc5RXF1YTFnU1JSRlMydlZ2bTZib2RZZmc?oc=5",
+    "source_title": "GLM-5.4 对比 Grok 4.8:仍未发布,仍在延期 - OrcaRouter",
+    "summary": "xAI 发布 Grok 4.8；具体里程碑意义待审核。",
+    "first_seen": "2026-12-05T09:09:44+00:00",
+    "last_seen": "2026-12-05T09:09:44+00:00",
+    "evidence": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNHJnVG10QnBKbnBGWXFreHJyUElwcUJCa0hKcXRjTHdHckVaT0ZqRFdncUJWMzZpQ1ZXQ2pVeU01VFB3MlE4MFZHdFNjNnc5RXF1YTFnU1JSRlMydlZ2bTZib2RZZmc?oc=5",
+        "title": "GLM-5.4 对比 Grok 4.8:仍未发布,仍在延期 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Fri, 04 Dec 2026 07:33:49 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "73e866dac2b5102c82d50aff86964ba7d223dfb3d219332558740711e256244c",
+        "excerpt": "GLM-5.4 对比 Grok 4.8:仍未发布,仍在延期 OrcaRouter",
+        "checked_at": "2026-12-05T09:09:44+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
     "model": "Qwen4-35B-A3B",
     "vendor": "阿里千问",
     "score": 65,
