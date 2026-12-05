@@ -91,6 +91,19 @@
     ]
   },
   {
+    "id": "qwen4-release-log",
+    "vendor": "阿里千问",
+    "kind": "github_readme",
+    "official": true,
+    "url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/README.md",
+    "page_url": "https://github.com/QwenLM/Qwen4",
+    "domains": [
+      "github.com",
+      "qwen.ai",
+      "raw.githubusercontent.com"
+    ]
+  },
+  {
     "id": "kimi-blog",
     "vendor": "月之暗面 Kimi",
     "kind": "links",

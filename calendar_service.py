@@ -24,7 +24,7 @@ PATTERNS = {
  'Google': r'\bGemini[ -]?\d+(?:\.\d+)*(?:[ -]+(?:Argon|Carbon|Hydrogen|Neon)(?:[ -]+Cyber[ -]+Permissive)?|\s+(?:Flash(?:\s+Cyber)?|Pro|Deep Think))?\b',
  'xAI': r'\bGrok[ -]?\d+(?:\.\d+)*\b',
  'DeepSeek': r'(?<![A-Za-z0-9])DeepSeek[ -]?(?:V|R)\d+(?:\.\d+)*(?:[ -](?:Exp|Flash|Pro))?(?![A-Za-z0-9]|\.\d)',
- '阿里千问': r'\bQwen[ -]?\d+(?:\.\d+)*(?:-(?:Coder|Max(?:-Thinking|-Preview)?|Flash-Next))?\b',
+ '阿里千问': r'\bQwen[ -]?\d+(?:\.\d+)*(?:-(?:Coder|Max(?:-Thinking|-Preview)?|Flash-Next|\d+B-A\d+B))?\b',
  '月之暗面 Kimi': r'\bKimi[ -]?K\d+(?:\.\d+)*(?:\s+Thinking)?\b',
  '智谱 GLM': r'\bGLM[ -]?\d+(?:\.\d+)*\b',
  '字节豆包': r'(?:\bSeed[ -]?\d+(?:\.\d+)*(?![A-Za-z0-9]|\.\d)|(?:豆包|Doubao)(?:大模型)?\s*\d+(?:\.\d+)*)',
