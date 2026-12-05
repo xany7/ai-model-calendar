@@ -1,6 +1,45 @@
 [
   {
     "status": "pending",
+    "model": "Qwen4-35B-A3B",
+    "vendor": "阿里千问",
+    "score": 65,
+    "important_minor": false,
+    "title_announcement": false,
+    "reasons": [
+      "未确认已经发布/可用。",
+      "需确认旗舰级或里程碑意义。",
+      "标题不是明确发布公告，需排除使用案例或后续报道。"
+    ],
+    "release_date": "2026-12-04",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "official-dated-entry",
+    "date_verified": true,
+    "id": "5aea78df3e2adfd48237",
+    "official": true,
+    "source_url": "https://github.com/QwenLM/Qwen4#news",
+    "source_title": "Qwen4-35B-A3B is now available on [Hugging Face Hub](https://huggingface.co/collections/Qwen/qwen4) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen4). Read more on the model card.",
+    "summary": "阿里千问 发布 Qwen4-35B-A3B；具体里程碑意义待审核。",
+    "first_seen": "2026-12-05T03:04:54+00:00",
+    "last_seen": "2026-12-05T03:04:54+00:00",
+    "evidence": [
+      {
+        "url": "https://github.com/QwenLM/Qwen4#news",
+        "title": "Qwen4-35B-A3B is now available on [Hugging Face Hub](https://huggingface.co/collections/Qwen/qwen4) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen4). Read more on the model card.",
+        "official": true,
+        "source_id": "qwen4-release-log",
+        "raw_date": "2026-12-04",
+        "date_provenance": "official-dated-entry",
+        "date_verified": true,
+        "sha256": "c3f10330bf8e0b72e92cc803622cc990f437a33c46a844c0ab6ce2f226052678",
+        "excerpt": "Qwen4-35B-A3B is now available on [Hugging Face Hub](https://huggingface.co/collections/Qwen/qwen4) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen4). Read more on the model card.",
+        "checked_at": "2026-12-05T03:04:54+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
     "model": "Introducing mid-conversation instructions in the Gemini API",
     "vendor": "Google",
     "score": 40,
@@ -17,7 +56,7 @@
     "source_title": "Introducing mid-conversation instructions in the Gemini API",
     "summary": "Google 发布 Introducing mid-conversation instructions in the Gemini API；具体里程碑意义待审核。",
     "first_seen": "2026-12-04T02:01:53+00:00",
-    "last_seen": "2026-12-04T02:01:53+00:00",
+    "last_seen": "2026-12-05T03:04:54+00:00",
     "evidence": [
       {
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
@@ -29,7 +68,7 @@
         "date_verified": true,
         "sha256": "f49c02b5748683750df17fbdb6d2563b7fabb0500359d149d73a88f963bbd1bf",
         "excerpt": "Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Clou",
-        "checked_at": "2026-12-04T02:01:53+00:00"
+        "checked_at": "2026-12-05T03:04:54+00:00"
       }
     ]
   },
@@ -1156,7 +1195,7 @@
     "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
     "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-04T02:01:53+00:00",
+    "last_seen": "2026-12-05T03:04:54+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1313,6 +1352,18 @@
         "sha256": "33b86f2915f45fcba5a776685659c96318208b3784d386a55de022fb167da674",
         "excerpt": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 驱动之家",
         "checked_at": "2026-12-04T02:01:53+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5",
+        "title": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 - 驱动之家",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Thu, 03 Dec 2026 12:54:00 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "7a305c76a160c99b6a4d904e154038033ed5e0a85cd6ae020e053229819d7540",
+        "excerpt": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 驱动之家",
+        "checked_at": "2026-12-05T03:04:54+00:00"
       }
     ],
     "reviewed_at": "2026-10-26T07:59:31+00:00",

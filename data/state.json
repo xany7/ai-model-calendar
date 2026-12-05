@@ -1821,9 +1821,9 @@
     "checked_at": "2026-11-27T09:42:52+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pU25tVEx3WXZwSjVJZTdxcXdEempuMXRkRmMxWFhBdWxwbEFvaHJVci1uTTFpNFpwYy1CNVRuWW8tZVI3V1BXbGpna2VFWVdzOFpGclB0SjZRVGNEOGRWLWE3R1o?oc=5": {
-    "fingerprint": "19de5b8c7317ad11d710e8b766bf208381eab5858176fe3d0c6dd1208c579a03",
+    "fingerprint": "c012998117cc6f080336e66916746f1dfa1920a0135a65aa5ec9b18a04560921",
     "completed": true,
-    "checked_at": "2026-11-27T09:42:52+00:00"
+    "checked_at": "2026-12-05T03:04:54+00:00"
   },
   "openai-rss|https://openai.com/index/introducing-gpt-6-cyber": {
     "fingerprint": "eb23e89d15318b0c0569efab2a5b36879934cb381c796b2f575971878d257a12",
@@ -1943,8 +1943,8 @@
   "google-ai|https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
     "fingerprint": "feb76fa6be716ddb7d8e525d4b53df98d85e5ce074686eff46f0580007074fff",
     "completed": false,
-    "checked_at": "2026-12-04T02:01:53+00:00",
-    "pending_rechecks": 0
+    "checked_at": "2026-12-05T03:04:54+00:00",
+    "pending_rechecks": 1
   },
   "google-ai|https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
     "fingerprint": "450d88a23e1700bd652c24285a0278d8a01d46c09732db025a07a2e4f0d2126c",
@@ -1960,5 +1960,16 @@
     "fingerprint": "c33ca0a0714228fd2631c2b91ea0aabdbb6c28241b384055d19f257e534a6edb",
     "completed": true,
     "checked_at": "2026-12-04T02:01:53+00:00"
+  },
+  "qwen4-release-log|https://github.com/QwenLM/Qwen4#news|2026-12-04": {
+    "fingerprint": "d6028477bc17a4b1e6e197bd85504a1f968f989c2c6259ea2d4673c0acb4c176",
+    "completed": false,
+    "checked_at": "2026-12-05T03:04:54+00:00",
+    "pending_rechecks": 0
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5": {
+    "fingerprint": "85ea571fee279dbae2a7adfcf457876e63728ba7d0a4d24f09e85759d2733870",
+    "completed": true,
+    "checked_at": "2026-12-05T03:04:54+00:00"
   }
 }
