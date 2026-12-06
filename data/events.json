@@ -1768,5 +1768,49 @@
     "updated_at": "2026-11-27T03:25:32+00:00",
     "sequence": 0,
     "status": "confirmed"
+  },
+  {
+    "id": "374353776daf08575e17",
+    "vendor": "MiniMax",
+    "model": "MiniMax M4",
+    "release_date": "2026-12-04",
+    "published_at": null,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "date_note": "MiniMax 官方 Research 和投资者关系公告目录标注 2026-12-04;未核准具体时刻,按官方公告日作为全天事件。",
+    "summary": "MiniMax 发布原生多模态旗舰 M4,API、M Plan 和 MiniMax Code 已开放;模型权重另待发布。",
+    "source_url": "https://www.minimax.io/blog/m4",
+    "sources": [
+      "https://www.minimax.io/blog/m4"
+    ],
+    "milestone_reason": "MiniMax 新一代通用旗舰,官方发布正文确认实际可用;原生多模态、百万 token 上下文,覆盖编码与长任务。",
+    "reviewed_by": "RanX",
+    "created_at": "2026-12-06T06:33:45+00:00",
+    "updated_at": "2026-12-06T06:33:45+00:00",
+    "sequence": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "5aea78df3e2adfd48237",
+    "vendor": "阿里千问",
+    "model": "Qwen4-35B-A3B",
+    "release_date": "2026-12-04",
+    "published_at": null,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "date_note": "QwenLM 官方发布日志标注 2026-12-04;未给具体时刻,按官方公告日作为全天事件。",
+    "summary": "阿里千问开放 Qwen4-35B-A3B 权重,支持文本、图像与视频输入。",
+    "source_url": "https://github.com/QwenLM/Qwen4#news",
+    "sources": [
+      "https://github.com/QwenLM/Qwen4#news"
+    ],
+    "milestone_reason": "Qwen4 首个开放权重模型,是已收录 Qwen4-Max 之外可独立获取的模型里程碑。",
+    "reviewed_by": "RanX",
+    "created_at": "2026-12-06T06:33:45+00:00",
+    "updated_at": "2026-12-06T06:33:45+00:00",
+    "sequence": 0,
+    "status": "confirmed"
   }
 ]

@@ -17,8 +17,9 @@ from urllib3.util.retry import Retry
 ROOT = Path(__file__).resolve().parent
 CST = ZoneInfo('Asia/Shanghai')
 PENDING_RECHECK_LIMIT = 3
-VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之暗面 Kimi','智谱 GLM','字节豆包','小米 MiMo']
+VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之暗面 Kimi','智谱 GLM','字节豆包','小米 MiMo','MiniMax']
 PATTERNS = {
+ 'MiniMax': r'\bMiniMax[ -]M[0-9]+(?![\w.-]|\s+Flash\b)',
  'OpenAI': r'\b(?:GPT[ -]?\d+(?:\.\d+)*(?:[ -](?:Astra|Sol|Codex|Cyber))?|OpenAI\s+o\d+)\b',
  'Anthropic': r'\bClaude\s+(?:(?:Opus|Sonnet|Haiku|Fable|Mythos)\s+)?\d+(?:\.\d+)*\b',
  'Google': r'\bGemini[ -]?\d+(?:\.\d+)*(?:[ -]+(?:Argon|Carbon|Hydrogen|Neon)(?:[ -]+Cyber[ -]+Permissive)?|\s+(?:Flash(?:\s+Cyber)?|Pro|Deep Think))?\b',

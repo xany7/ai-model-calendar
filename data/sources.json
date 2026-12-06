@@ -149,6 +149,17 @@
     "content_selector": ".mdxContent"
   },
   {
+    "id": "minimax-research",
+    "vendor": "MiniMax",
+    "kind": "links",
+    "official": true,
+    "url": "https://www.minimax.io/blog",
+    "domains": [
+      "minimax.io"
+    ],
+    "path_pattern": "/blog/m[0-9]+/?$"
+  },
+  {
     "id": "techcrunch-ai",
     "vendor": null,
     "kind": "rss",

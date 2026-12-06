@@ -1,6 +1,51 @@
 [
   {
-    "status": "pending",
+    "id": "374353776daf08575e17",
+    "status": "approved",
+    "vendor": "MiniMax",
+    "model": "MiniMax M4",
+    "score": 100,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [
+      "正式发布证据已人工复核"
+    ],
+    "release_date": "2026-12-04",
+    "published_at": null,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "official": true,
+    "source_url": "https://www.minimax.io/blog/m4",
+    "source_title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+    "summary": "MiniMax 发布原生多模态旗舰 M4,API、M Plan 和 MiniMax Code 已开放;模型权重另待发布。",
+    "first_seen": "2026-12-06T06:33:45+00:00",
+    "last_seen": "2026-12-06T06:33:45+00:00",
+    "evidence": [
+      {
+        "url": "https://www.minimax.io/blog/m4",
+        "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+        "official": true,
+        "source_id": "minimax-research",
+        "raw_date": "2026-12-04",
+        "date_provenance": "official-index-date",
+        "date_verified": true,
+        "sha256": "2a49ddad4f5540ff729f917cac81cb32107e38e099f0d766c184defb0f561b0e",
+        "excerpt": "官方发布正文确认 API、M Plan、MiniMax Code 可用；官方公告目录标注 2026-12-04。",
+        "checked_at": "2026-12-06T06:33:45+00:00"
+      }
+    ],
+    "milestone_reason": "MiniMax 新一代通用旗舰,官方发布正文确认实际可用;原生多模态、百万 token 上下文,覆盖编码与长任务。",
+    "date_note": "MiniMax 官方 Research 和投资者关系公告目录标注 2026-12-04;未核准具体时刻,按官方公告日作为全天事件。",
+    "reviewed_sources": [
+      "https://www.minimax.io/blog/m4"
+    ],
+    "event_id": "374353776daf08575e17",
+    "reviewed_at": "2026-12-06T06:33:45+00:00",
+    "reviewed_by": "RanX"
+  },
+  {
+    "status": "rejected",
     "model": "Grok 4.8",
     "vendor": "xAI",
     "score": 30,
@@ -13,7 +58,7 @@
       "新闻仅作发现线索，必须补充官方来源。",
       "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": "2026-12-04",
+    "release_date": null,
     "published_at": "2026-12-04T07:33:49+00:00",
     "date_precision": "timestamp",
     "date_provenance": "news-rss",
@@ -22,7 +67,7 @@
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNHJnVG10QnBKbnBGWXFreHJyUElwcUJCa0hKcXRjTHdHckVaT0ZqRFdncUJWMzZpQ1ZXQ2pVeU01VFB3MlE4MFZHdFNjNnc5RXF1YTFnU1JSRlMydlZ2bTZib2RZZmc?oc=5",
     "source_title": "GLM-5.4 对比 Grok 4.8:仍未发布,仍在延期 - OrcaRouter",
-    "summary": "xAI 发布 Grok 4.8；具体里程碑意义待审核。",
+    "summary": "第三方报道 Grok 4.8 尚未发布。",
     "first_seen": "2026-12-05T09:09:44+00:00",
     "last_seen": "2026-12-05T09:09:44+00:00",
     "evidence": [
@@ -38,10 +83,13 @@
         "excerpt": "GLM-5.4 对比 Grok 4.8:仍未发布,仍在延期 OrcaRouter",
         "checked_at": "2026-12-05T09:09:44+00:00"
       }
-    ]
+    ],
+    "decision_reason": "来源称仍未发布，媒体发布时间不是模型发布日期；无独立官方可用证据。后续有更强官方证据可重新核验。",
+    "reviewed_at": "2026-12-06T06:33:45+00:00",
+    "reviewed_by": "RanX"
   },
   {
-    "status": "pending",
+    "status": "approved",
     "model": "Qwen4-35B-A3B",
     "vendor": "阿里千问",
     "score": 65,
@@ -54,14 +102,14 @@
     ],
     "release_date": "2026-12-04",
     "published_at": null,
-    "date_precision": "official-date-only",
-    "date_provenance": "official-dated-entry",
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
     "date_verified": true,
     "id": "5aea78df3e2adfd48237",
     "official": true,
     "source_url": "https://github.com/QwenLM/Qwen4#news",
     "source_title": "Qwen4-35B-A3B is now available on [Hugging Face Hub](https://huggingface.co/collections/Qwen/qwen4) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen4). Read more on the model card.",
-    "summary": "阿里千问 发布 Qwen4-35B-A3B；具体里程碑意义待审核。",
+    "summary": "阿里千问开放 Qwen4-35B-A3B 权重,支持文本、图像与视频输入。",
     "first_seen": "2026-12-05T03:04:54+00:00",
     "last_seen": "2026-12-05T03:04:54+00:00",
     "evidence": [
@@ -77,10 +125,18 @@
         "excerpt": "Qwen4-35B-A3B is now available on [Hugging Face Hub](https://huggingface.co/collections/Qwen/qwen4) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen4). Read more on the model card.",
         "checked_at": "2026-12-05T03:04:54+00:00"
       }
-    ]
+    ],
+    "milestone_reason": "Qwen4 首个开放权重模型,是已收录 Qwen4-Max 之外可独立获取的模型里程碑。",
+    "date_note": "QwenLM 官方发布日志标注 2026-12-04;未给具体时刻,按官方公告日作为全天事件。",
+    "reviewed_sources": [
+      "https://github.com/QwenLM/Qwen4#news"
+    ],
+    "event_id": "5aea78df3e2adfd48237",
+    "reviewed_at": "2026-12-06T06:33:45+00:00",
+    "reviewed_by": "RanX"
   },
   {
-    "status": "pending",
+    "status": "rejected",
     "model": "Introducing mid-conversation instructions in the Gemini API",
     "vendor": "Google",
     "score": 40,
@@ -88,14 +144,14 @@
     "reasons": [
       "未知命名：需确认是否为通用旗舰模型及规范模型名。"
     ],
-    "release_date": "2026-12-04",
+    "release_date": null,
     "published_at": "2026-12-03T18:00:00+00:00",
     "date_precision": "timestamp",
     "id": "954f140ed379e6a2516a",
     "official": true,
     "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
     "source_title": "Introducing mid-conversation instructions in the Gemini API",
-    "summary": "Google 发布 Introducing mid-conversation instructions in the Gemini API；具体里程碑意义待审核。",
+    "summary": "Google 介绍 Gemini API 的会话中途指令功能。",
     "first_seen": "2026-12-04T02:01:53+00:00",
     "last_seen": "2026-12-05T03:04:54+00:00",
     "evidence": [
@@ -111,7 +167,10 @@
         "excerpt": "Introducing mid-conversation instructions in the Gemini API Dec 03, 2026 | x.com Facebook LinkedIn Mail Copy link Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Trey Nguyen Product Manager, Gemini API Daniel Kyme Product Manager, Google Clou",
         "checked_at": "2026-12-05T03:04:54+00:00"
       }
-    ]
+    ],
+    "decision_reason": "Google 官方文章是 Gemini API 会话中途指令功能，不是独立模型发布。",
+    "reviewed_at": "2026-12-06T06:33:45+00:00",
+    "reviewed_by": "RanX"
   },
   {
     "id": "5545554e69b44d8eb6dc",
