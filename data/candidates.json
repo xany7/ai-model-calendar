@@ -1,5 +1,46 @@
 [
   {
+    "status": "pending",
+    "model": "GLM-5.5",
+    "vendor": "智谱 GLM",
+    "score": 30,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [
+      "需确认旗舰级或里程碑意义。",
+      "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
+      "发布日期未核实；需确认官方日期口径。",
+      "新闻仅作发现线索，必须补充官方来源。",
+      "正文未验证或只有目录/仓库信息。"
+    ],
+    "release_date": "2026-12-05",
+    "published_at": "2026-12-05T00:25:21+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "news-rss",
+    "date_verified": false,
+    "id": "79d51b9cfb5cc3e167f8",
+    "official": false,
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sYkZEcDdBR1lsdElUbXJUcERKVlB0djBtdXRiT2NDaEpvdDhUTzN3T21vU09aWTQ5T3psTFlkeWR0aUNNTjl3RGR0WGFWZEdScFNLLVdid19tUUVpOElFWjdIMHJFOVpsSFZn?oc=5",
+    "source_title": "SubQ Savant 与 GLM-5.5:竞争对手为何尚未发布 - OrcaRouter",
+    "summary": "智谱 GLM 发布 GLM-5.5；具体里程碑意义待审核。",
+    "first_seen": "2026-12-06T08:55:51+00:00",
+    "last_seen": "2026-12-06T08:55:51+00:00",
+    "evidence": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sYkZEcDdBR1lsdElUbXJUcERKVlB0djBtdXRiT2NDaEpvdDhUTzN3T21vU09aWTQ5T3psTFlkeWR0aUNNTjl3RGR0WGFWZEdScFNLLVdid19tUUVpOElFWjdIMHJFOVpsSFZn?oc=5",
+        "title": "SubQ Savant 与 GLM-5.5:竞争对手为何尚未发布 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Sat, 05 Dec 2026 00:25:21 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "8f6c0b0cfc082a9dff4de77996d4b9cca0fed898478ac5c5cc7ca5cdf8f27d06",
+        "excerpt": "SubQ Savant 与 GLM-5.5:竞争对手为何尚未发布 OrcaRouter",
+        "checked_at": "2026-12-06T08:55:51+00:00"
+      }
+    ]
+  },
+  {
     "id": "374353776daf08575e17",
     "status": "approved",
     "vendor": "MiniMax",

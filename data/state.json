@@ -1942,9 +1942,8 @@
   },
   "google-ai|https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
     "fingerprint": "feb76fa6be716ddb7d8e525d4b53df98d85e5ce074686eff46f0580007074fff",
-    "completed": false,
-    "checked_at": "2026-12-05T03:04:54+00:00",
-    "pending_rechecks": 1
+    "completed": true,
+    "checked_at": "2026-12-06T08:55:51+00:00"
   },
   "google-ai|https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": {
     "fingerprint": "450d88a23e1700bd652c24285a0278d8a01d46c09732db025a07a2e4f0d2126c",
@@ -1963,9 +1962,8 @@
   },
   "qwen4-release-log|https://github.com/QwenLM/Qwen4#news|2026-12-04": {
     "fingerprint": "d6028477bc17a4b1e6e197bd85504a1f968f989c2c6259ea2d4673c0acb4c176",
-    "completed": false,
-    "checked_at": "2026-12-05T03:04:54+00:00",
-    "pending_rechecks": 0
+    "completed": true,
+    "checked_at": "2026-12-06T08:55:51+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5": {
     "fingerprint": "85ea571fee279dbae2a7adfcf457876e63728ba7d0a4d24f09e85759d2733870",
@@ -1981,5 +1979,20 @@
     "fingerprint": "dcb9613d90181ea6420883bf5237e32e02b1e064a61c2813a5dcc575694de71c",
     "completed": true,
     "checked_at": "2026-12-05T09:09:44+00:00"
+  },
+  "minimax-research|https://www.minimax.io/blog/m4": {
+    "fingerprint": "fd250d8b439459b5d5a3caba14aac74ad5e1749afcae0350cdb3ed6999887d6d",
+    "completed": true,
+    "checked_at": "2026-12-06T08:55:51+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wR2s4bDZDMWxjaEpLMkFfN2FwVDMzaHhZV0kyMkc3ZWJ1dmMxejR5V0FTNTZhaGRCTzJBWER5NFNEbnNqMnpuVUd5X0I?oc=5": {
+    "fingerprint": "09ea38e295e430c5520940c2fc4bcde05dffd487eb1bf74859394d519e0c5dd9",
+    "completed": true,
+    "checked_at": "2026-12-06T08:55:51+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMia0FVX3lxTE9sYkZEcDdBR1lsdElUbXJUcERKVlB0djBtdXRiT2NDaEpvdDhUTzN3T21vU09aWTQ5T3psTFlkeWR0aUNNTjl3RGR0WGFWZEdScFNLLVdid19tUUVpOElFWjdIMHJFOVpsSFZn?oc=5": {
+    "fingerprint": "93e523f21b210382997d2931a25798331d824bedbe23be38a6239778e4d1008d",
+    "completed": true,
+    "checked_at": "2026-12-06T08:55:51+00:00"
   }
 }
