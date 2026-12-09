@@ -1375,7 +1375,7 @@
     "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
     "summary": "DeepSeek V4.1 Pro：官方提及未来上线，未给日期。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-05T03:04:54+00:00",
+    "last_seen": "2026-12-09T12:52:07+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1544,6 +1544,18 @@
         "sha256": "7a305c76a160c99b6a4d904e154038033ed5e0a85cd6ae020e053229819d7540",
         "excerpt": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 驱动之家",
         "checked_at": "2026-12-05T03:04:54+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56OHRvWjFLYmo5alprQ2RhdmZtWW5DTEIwSnNQaHlDSUJ2WFFJdUR5MW94V0xqc1ZLaFZDRW5sV3Z6Q0lpNGQyUUpZVjNod3FadGRReVk1SHlNS3lNWXlpbFVsQklYd3FWOGh5YjhxNE1DM2hiNF8xbEppMWY?oc=5",
+        "title": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 09 Dec 2026 03:40:35 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "35de7d5fb6566eb7f30ff28d793326ce1158ad79fdae4edf9cfc932ae7347395",
+        "excerpt": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 OrcaRouter",
+        "checked_at": "2026-12-09T12:52:07+00:00"
       }
     ],
     "reviewed_at": "2026-12-09T04:47:22+00:00",
