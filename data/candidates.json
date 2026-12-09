@@ -1,6 +1,6 @@
 [
   {
-    "status": "pending",
+    "status": "rejected",
     "model": "GLM-5.5",
     "vendor": "智谱 GLM",
     "score": 30,
@@ -13,16 +13,16 @@
       "新闻仅作发现线索，必须补充官方来源。",
       "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": "2026-12-05",
-    "published_at": "2026-12-05T00:25:21+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "manual-unverified",
     "date_verified": false,
     "id": "79d51b9cfb5cc3e167f8",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sYkZEcDdBR1lsdElUbXJUcERKVlB0djBtdXRiT2NDaEpvdDhUTzN3T21vU09aWTQ5T3psTFlkeWR0aUNNTjl3RGR0WGFWZEdScFNLLVdid19tUUVpOElFWjdIMHJFOVpsSFZn?oc=5",
     "source_title": "SubQ Savant 与 GLM-5.5:竞争对手为何尚未发布 - OrcaRouter",
-    "summary": "智谱 GLM 发布 GLM-5.5；具体里程碑意义待审核。",
+    "summary": "GLM-5.5：非官方传闻，未核实发布或日期。",
     "first_seen": "2026-12-06T08:55:51+00:00",
     "last_seen": "2026-12-08T11:53:50+00:00",
     "evidence": [
@@ -50,7 +50,18 @@
         "excerpt": "Step 5 对比 GLM-5.5:一个已定价,另一个只是传闻 OrcaRouter",
         "checked_at": "2026-12-08T11:53:50+00:00"
       }
-    ]
+    ],
+    "decision_reason": "现有 OrcaRouter 证据写的是“尚未发布”或“只是传闻”，并非智谱发布公告。",
+    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_by": "RanX",
+    "review_checks": [
+      {
+        "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+        "checked_at": "2026-12-09T04:47:22+00:00",
+        "method": "official-page-read"
+      }
+    ],
+    "current_evidence_decision": "excluded"
   },
   {
     "id": "374353776daf08575e17",
@@ -682,7 +693,7 @@
     "reviewed_by": "Codex (authorized by xany7)"
   },
   {
-    "status": "pending",
+    "status": "rejected",
     "model": "DeepSeek V5",
     "vendor": "DeepSeek",
     "score": 40,
@@ -694,16 +705,16 @@
       "新闻仅作发现线索，必须补充官方来源。",
       "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": "2026-10-28",
-    "published_at": "2026-10-28T08:26:00+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "manual-unverified",
     "date_verified": false,
     "id": "ef37bf9409dfd1d82b9d",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yNUNIRXNSTmxzd0x5Und5eUlJTzBMUlJRSGljYjJNa2R5RHREdzNTTUJaZ182bGwwSGV5a2FpZzFsYTRkUkswWG1KXzZZV2s?oc=5",
     "source_title": "AI日报:DeepMind发布世界模型Genie4;WorkBuddy上线远程控制;DeepSeek V5 惊现官方代码库 - AIBase",
-    "summary": "DeepSeek 发布 DeepSeek V5；具体里程碑意义待审核。",
+    "summary": "DeepSeek V5：代码占位线索，不是正式发布。",
     "first_seen": "2026-10-28T06:53:20+00:00",
     "last_seen": "2026-11-22T08:03:22+00:00",
     "evidence": [
@@ -743,7 +754,18 @@
         "excerpt": "苹果发触屏笔记本,最高 11 万元;DeepSeek V5 模型代码现身;宇树首发财报,净利增 270% 极客公园",
         "checked_at": "2026-11-22T08:03:22+00:00"
       }
-    ]
+    ],
+    "decision_reason": "Harness 代码中的型号标识不能证明公开可用；未见 DeepSeek 官方发布公告。",
+    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_by": "RanX",
+    "review_checks": [
+      {
+        "url": "https://api-docs.deepseek.com/updates/",
+        "checked_at": "2026-12-09T04:47:22+00:00",
+        "method": "official-page-read"
+      }
+    ],
+    "current_evidence_decision": "excluded"
   },
   {
     "status": "approved",
@@ -1262,7 +1284,7 @@
     "date_note": "原新闻日期仅用于发现；本次未核实正式模型发布日期。"
   },
   {
-    "status": "pending",
+    "status": "rejected",
     "model": "豆包2.2",
     "vendor": "字节豆包",
     "score": 30,
@@ -1274,13 +1296,13 @@
     "release_date": null,
     "published_at": null,
     "date_precision": "unknown",
-    "date_provenance": "unverified-news",
+    "date_provenance": "manual-unverified",
     "date_verified": false,
     "id": "8351fbc656dc66347702",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGamx6TXo5V19Xa2ktVzFCdG9OWXJQazhaMk9OUURDbmJjVk02aHFVaktza3ZIU05kNmJ0enZmVDc0NDYtU2JBMGNJVTcyZWQzMmNn?oc=5",
     "source_title": "曝字节豆包2.2推迟发布:正全力攻坚Coding相关能力 - 搜狐网",
-    "summary": "豆包2.2 线索待核实：尚无本次可确认的官方独立首发及日期。",
+    "summary": "豆包 2.2：媒体传闻，官方发布日期未核实。",
     "first_seen": "2026-10-05T07:07:52+00:00",
     "last_seen": "2026-10-05T07:07:52+00:00",
     "evidence": [
@@ -1297,9 +1319,9 @@
         "checked_at": "2026-10-05T07:07:52+00:00"
       }
     ],
-    "reviewed_at": "2026-10-26T08:05:39+00:00",
-    "reviewed_by": "Codex (authorized by xany7)",
-    "decision_reason": "原线索明确为豆包2.2延期报道，不是模型已公开可用公告，因此排除该发现线索；官方 Seed 基础模型目录和模型页尚不能核实豆包2.2正式首发日期。不据此断言型号不存在；未来独立官方首发仍须满足全部收录门槛。 当前这条证据已审核且不予发布；模型级候选保留待证，等待独立官方首发与日期，避免永久压制未来真实发布。",
+    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "8 月 31 日媒体称推迟发布，未有厂商独立首发或正式日期，不把该报道作为发布证据。",
     "reviewed_sources": [
       "https://seed.bytedance.com/zh/blog_list/foundation",
       "https://seed.bytedance.com/zh/models?view_from=homepage_tab"
@@ -1313,6 +1335,11 @@
       {
         "url": "https://seed.bytedance.com/zh/models?view_from=homepage_tab",
         "checked_at": "2026-10-26T07:59:31+00:00",
+        "method": "official-page-read"
+      },
+      {
+        "url": "https://seed.bytedance.com/zh/models",
+        "checked_at": "2026-12-09T04:47:22+00:00",
         "method": "official-page-read"
       }
     ],
@@ -1337,16 +1364,16 @@
       "新闻仅作发现线索，必须补充官方来源。",
       "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": "2026-11-25",
-    "published_at": "2026-11-25T08:00:00+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "manual-unverified",
     "date_verified": false,
     "id": "aa2c54afb591879de0cd",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VSHhETmdVZ2VFU0xSYVhCQ2RBSUZQUHNMTFg3b0V2d2FkNDk3bHp2XzZKUFdYTFFlVkgxdXFVWFZoeV9JUExUb2hIdXV2eXcwc1N0TkVkUXU?oc=5",
     "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
-    "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
+    "summary": "DeepSeek V4.1 Pro：官方提及未来上线，未给日期。",
     "first_seen": "2026-10-02T08:24:24+00:00",
     "last_seen": "2026-12-05T03:04:54+00:00",
     "evidence": [
@@ -1519,12 +1546,19 @@
         "checked_at": "2026-12-05T03:04:54+00:00"
       }
     ],
-    "reviewed_at": "2026-10-26T07:59:31+00:00",
-    "reviewed_by": "Codex (authorized by xany7)",
-    "decision_reason": "V4.1 Pro 新闻为“有望发布/灰度测试”线索。已查看官方 Research & News 及 V4.1 Flash 官方 API 文档；文档只说在未来 V4.1 Pro 上线前将旧 Pro 请求路由至 Flash，不能据此确认 Pro 已发布。保留待审，9月28日新闻时间不当作正式发布日期，也不与已收录 Flash 混同。",
+    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "9 月 10 日官方提及未来 V4.1 Pro，未定日；当前 API 旧 Pro 路由至 Flash 不能证明 V4.1 Pro 已上线。",
     "reviewed_sources": [
       "https://www.deepseek.com/en/news/",
       "https://api-docs.deepseek.com/zh-cn/news/news260910/"
+    ],
+    "review_checks": [
+      {
+        "url": "https://api-docs.deepseek.com/zh-cn/news/news260910/",
+        "checked_at": "2026-12-09T04:47:22+00:00",
+        "method": "official-page-read"
+      }
     ]
   },
   {
@@ -1540,13 +1574,13 @@
     "release_date": null,
     "published_at": null,
     "date_precision": "unknown",
-    "date_provenance": "unverified-news",
+    "date_provenance": "manual-unverified",
     "date_verified": false,
     "id": "ecc8228545615763ad89",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkZha1VCUzg1Q3IwWmk4OWhmdEFHVU5CSU9rYUhtbzJfWE1HTF9IcXJfUzR4NUFaX1NfbmVGZm9zbDRWSW5TdVJkWTd5S1lZa2VaNXpaSE1DMzBtNnpxTnNWZU1IcW1WZjhkSUYzbHk1QlJDczNjdURJZWRpdzV0ODlIRVo2ejg?oc=5",
     "source_title": "小米MiMo-V3全新架构核心技术HySparse2正式发布 百万Token下预填充算力降低5倍 - 新浪财经",
-    "summary": "MiMo-V3 线索待核实：尚无本次可确认的官方独立首发及日期。",
+    "summary": "MiMo-V3：架构研究不能证实独立型号发布，无核实日期。",
     "first_seen": "2026-10-02T08:24:24+00:00",
     "last_seen": "2026-10-10T07:12:58+00:00",
     "evidence": [
@@ -1575,9 +1609,9 @@
         "checked_at": "2026-10-10T07:12:58+00:00"
       }
     ],
-    "reviewed_at": "2026-10-26T08:05:39+00:00",
-    "reviewed_by": "Codex (authorized by xany7)",
-    "decision_reason": "原线索对应 HySparse2 架构研究；原始论文 arXiv:2609.26368 于2026-09-22提交，讨论两级KV共享注意力，并在80B-A3B模型上进行实验，不是MiMo-V3模型正式公开可用公告。排除该技术报道，论文提交日和9月23/24日新闻日均不当作模型首发；不据此断言未来MiMo-V3不存在。 当前这条证据已审核且不予发布；模型级候选保留待证，等待独立官方首发与日期，避免永久压制未来真实发布。",
+    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "HySparse2 为架构研究，不能证明 MiMo-V3 发布；官方模型日志未提供该型号的独立首发证据，保留待核。",
     "reviewed_sources": [
       "https://mimo.mi.com/docs/zh-CN/updates/model#2026-09-22-mimo-v26-系列发布",
       "https://mimo.xiaomi.com/",
@@ -1598,6 +1632,11 @@
         "url": "https://arxiv.org/abs/2609.26368",
         "checked_at": "2026-10-26T08:01:48+00:00",
         "method": "primary-research-read"
+      },
+      {
+        "url": "https://mimo.mi.com/docs/zh-CN/updates/model",
+        "checked_at": "2026-12-09T04:47:22+00:00",
+        "method": "official-page-read"
       }
     ],
     "review_findings": [
