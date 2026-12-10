@@ -2069,5 +2069,40 @@
     "fingerprint": "855236d8817d945e8df58868b2bb87d4d2e9383e1fea8a28eacf8942dff4f44c",
     "completed": true,
     "checked_at": "2026-12-09T12:52:07+00:00"
+  },
+  "openai-rss|https://openai.com/index/violence-interventions-in-chatgpt": {
+    "fingerprint": "2666d20ec7fc76c88f00b10f7be578da3abf03a818a9d034128e17981b4022d4",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JZGtZVmlJdGJmSmNpd0JBLTYyLWp5MW8xeWJ4Q2tfS2VxYm1JNzZ4SlowODlDLXJqejdfaFBHNzM5enMyNnRINGpZOA?oc=5": {
+    "fingerprint": "976582c0684e181e18ef6a84784a9f45cfc8211bfd83245c25b122716cc118e9",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUEh0bFJfQ2szZHhLU3V3dlhyY0R4WTRrZDU4WFhPVFFVRERlVmxXQTVFODhrQmdMMHd6OVpxcnZQUzhMQllXX2JfSTVHaGhYS19CVmhlc3huWGs?oc=5": {
+    "fingerprint": "f2229277aed4c9081d8a6a9f5cb0e14286c10738124a8f9f7366c23a2f7ad658",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rOVF5ZzlRRGhYanBDcmk1dXpJeGRfTDY3aks0Wi1aaUlBd3JtV0NQVTg5WFFGbkVlR3N0VmlnVWpUWHVTQXB1U0xyallzelVzYnFxNFUzNGozd1E?oc=5": {
+    "fingerprint": "b9408689629647d517c3a939b00e325cea7016d46bc5c3d67d88bbd728a3a5bd",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdU1CVlB2TGVTSFdoWmRWLVBLUkRRU1pobTNqOXdFTnhnbVpqNGZ0UnpZV1Z2YVRvWDVLOXdQa2dNQV8zcy11cTI0YlFyTTNXRFFMTWprS3ZNM0JXdnJUak5rNUk?oc=5": {
+    "fingerprint": "d0655d3160f1cde4b7bcb384be401544d79f88c40fa09e5310534c3a95a45b21",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kaXEzZTRFMWZCQzRDc2hwcVFKMGVCNEFxWnRtenUzbjJ4RlpaX0NHSTJqRTdsN2ItcXZBbWtsblhIcDZwV01mTzZ1MXJBajdJZ0dfRnNEOE04VzA?oc=5": {
+    "fingerprint": "612b79dfb01baa806ca3cda1ccfb88b273d393eb4dc9353292d0354db5b4f8ea",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiUkFVX3lxTE50RTg1RTlrM1ZQb3R3dW53aXc3VXJiYm4xUkxmRmhoZWRaVUt1Um9vczZpX3pYV3ZjX214aDFRUTdXM25ISzQtck9Zb2hFVE1hbEE?oc=5": {
+    "fingerprint": "c2899defd02c80f64c83c5f2c2b7d3bb0f1c795a352f2506643d4ecae932ab28",
+    "completed": true,
+    "checked_at": "2026-12-10T15:25:48+00:00"
   }
 }

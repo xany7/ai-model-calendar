@@ -1,5 +1,45 @@
 [
   {
+    "status": "pending",
+    "model": "Kimi K4",
+    "vendor": "月之暗面 Kimi",
+    "score": 40,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [
+      "需确认旗舰级或里程碑意义。",
+      "发布日期未核实；需确认官方日期口径。",
+      "新闻仅作发现线索，必须补充官方来源。",
+      "正文未验证或只有目录/仓库信息。"
+    ],
+    "release_date": "2026-12-10",
+    "published_at": "2026-12-09T20:53:20+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "news-rss",
+    "date_verified": false,
+    "id": "16d7bc961c5ba9856995",
+    "official": false,
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdU1CVlB2TGVTSFdoWmRWLVBLUkRRU1pobTNqOXdFTnhnbVpqNGZ0UnpZV1Z2YVRvWDVLOXdQa2dNQV8zcy11cTI0YlFyTTNXRFFMTWprS3ZNM0JXdnJUak5rNUk?oc=5",
+    "source_title": "Step 5 对比 Kimi K4:一个已发布,另一个只是个日期 - OrcaRouter",
+    "summary": "月之暗面 Kimi 发布 Kimi K4；具体里程碑意义待审核。",
+    "first_seen": "2026-12-10T15:25:48+00:00",
+    "last_seen": "2026-12-10T15:25:48+00:00",
+    "evidence": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdU1CVlB2TGVTSFdoWmRWLVBLUkRRU1pobTNqOXdFTnhnbVpqNGZ0UnpZV1Z2YVRvWDVLOXdQa2dNQV8zcy11cTI0YlFyTTNXRFFMTWprS3ZNM0JXdnJUak5rNUk?oc=5",
+        "title": "Step 5 对比 Kimi K4:一个已发布,另一个只是个日期 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 09 Dec 2026 20:53:20 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "b5cb65ecc7fd67eb07f79219a206f849257d89a21c76e6a2a5d0a9e7990242ff",
+        "excerpt": "Step 5 对比 Kimi K4:一个已发布,另一个只是个日期 OrcaRouter",
+        "checked_at": "2026-12-10T15:25:48+00:00"
+      }
+    ]
+  },
+  {
     "status": "rejected",
     "model": "GLM-5.5",
     "vendor": "智谱 GLM",
