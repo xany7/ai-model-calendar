@@ -1812,5 +1812,27 @@
     "updated_at": "2026-12-06T06:33:45+00:00",
     "sequence": 0,
     "status": "confirmed"
+  },
+  {
+    "id": "75ff2b1d94fbcfe9f425",
+    "vendor": "OpenAI",
+    "model": "GPT-6.3 Astra",
+    "release_date": "2026-12-12",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "date_note": "OpenAI 官方 RSS:2026-12-11 19:00 UTC,即北京时间 2026-12-12 03:00;日历按北京时间收录。",
+    "summary": "OpenAI 发布新旗舰 GPT-6.3 Astra,API 已可用,ChatGPT 和 Codex 分批开放;Responses API 支持直接音频输入和视频理解工具。",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "sources": [
+      "https://openai.com/index/introducing-gpt-6-3-astra"
+    ],
+    "milestone_reason": "OpenAI 官方发布与 API 日志确认旗舰已正式可用,直接处理音频和视频理解是实质能力更新。",
+    "reviewed_by": "xany7",
+    "created_at": "2026-12-12T18:56:38+00:00",
+    "updated_at": "2026-12-12T18:56:38+00:00",
+    "sequence": 0,
+    "status": "confirmed"
   }
 ]

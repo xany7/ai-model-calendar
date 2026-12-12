@@ -1,6 +1,6 @@
 [
   {
-    "status": "pending",
+    "status": "approved",
     "model": "GPT-6.3 Astra",
     "vendor": "OpenAI",
     "score": 90,
@@ -12,13 +12,13 @@
     "release_date": "2026-12-12",
     "published_at": "2026-12-11T19:00:00+00:00",
     "date_precision": "timestamp",
-    "date_provenance": "official-rss",
+    "date_provenance": "manual-official-review",
     "date_verified": true,
     "id": "75ff2b1d94fbcfe9f425",
     "official": true,
     "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
     "source_title": "Introducing GPT-6.3 Astra",
-    "summary": "OpenAI 发布 GPT-6.3 Astra；官方将其定位为新一代或旗舰模型。",
+    "summary": "OpenAI 发布新旗舰 GPT-6.3 Astra,API 已可用,ChatGPT 和 Codex 分批开放;Responses API 支持直接音频输入和视频理解工具。",
     "first_seen": "2026-12-12T15:38:30+00:00",
     "last_seen": "2026-12-12T15:38:30+00:00",
     "evidence": [
@@ -46,7 +46,15 @@
         "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re",
         "checked_at": "2026-12-12T15:38:30+00:00"
       }
-    ]
+    ],
+    "milestone_reason": "OpenAI 官方发布与 API 日志确认旗舰已正式可用,直接处理音频和视频理解是实质能力更新。",
+    "date_note": "OpenAI 官方 RSS:2026-12-11 19:00 UTC,即北京时间 2026-12-12 03:00;日历按北京时间收录。",
+    "reviewed_sources": [
+      "https://openai.com/index/introducing-gpt-6-3-astra"
+    ],
+    "event_id": "75ff2b1d94fbcfe9f425",
+    "reviewed_at": "2026-12-12T18:56:38+00:00",
+    "reviewed_by": "xany7"
   },
   {
     "status": "pending",
