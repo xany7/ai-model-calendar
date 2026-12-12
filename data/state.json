@@ -2109,5 +2109,26 @@
     "fingerprint": "77ef07c09f568e3fa4dd14f8fed91dd763c2a767d657b6c46b4b200bab86d70a",
     "completed": true,
     "checked_at": "2026-12-11T16:28:29+00:00"
+  },
+  "openai-rss|https://openai.com/index/introducing-gpt-6-3-astra": {
+    "fingerprint": "924ef9bfe0f537a52b9a1e15af6536fd74b3d5a681931c05075b8950f276a491",
+    "completed": false,
+    "checked_at": "2026-12-12T15:38:30+00:00",
+    "pending_rechecks": 0
+  },
+  "openai-rss|https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "fingerprint": "7d76b0e87fd72d68b18221235187811ede6d8d7cc0bd1cc9bab8f774fc62a937",
+    "completed": true,
+    "checked_at": "2026-12-12T15:38:30+00:00"
+  },
+  "verge-ai|https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+    "fingerprint": "f8671139c595f6783b5bc4c4aa3ef424c71a968ab0048919df9a2782490fe44a",
+    "completed": true,
+    "checked_at": "2026-12-12T15:38:30+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rZ1ZicFJpYnlUVVFzcW9oVkJidmswNFVMVWxOMDJCSTRscVh0OGRVcTJHU2k5NnFoQVRScE5NeUNidDdiVXJvNUtjb1ZETDJxb1RGbGFnNDliUDU0R0hNSQ?oc=5": {
+    "fingerprint": "4e9602ee7ccb6d5f84b9cf9f1e6ada2038aab1f885aa63a077fd4486b00cb759",
+    "completed": true,
+    "checked_at": "2026-12-12T15:38:30+00:00"
   }
 }

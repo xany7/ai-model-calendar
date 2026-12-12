@@ -1,6 +1,55 @@
 [
   {
     "status": "pending",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "score": 90,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [
+      "小版本尚无明确的旗舰定位或重大能力跃迁证据。"
+    ],
+    "release_date": "2026-12-12",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "official-rss",
+    "date_verified": true,
+    "id": "75ff2b1d94fbcfe9f425",
+    "official": true,
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source_title": "Introducing GPT-6.3 Astra",
+    "summary": "OpenAI 发布 GPT-6.3 Astra；官方将其定位为新一代或旗舰模型。",
+    "first_seen": "2026-12-12T15:38:30+00:00",
+    "last_seen": "2026-12-12T15:38:30+00:00",
+    "evidence": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "title": "Introducing GPT-6.3 Astra",
+        "official": true,
+        "source_id": "openai-rss",
+        "raw_date": "Fri, 11 Dec 2026 19:00:00 GMT",
+        "date_provenance": "official-rss",
+        "date_verified": true,
+        "sha256": "44b7f0dd971fd4782f6ff5a598a15df7ea885e1f38275c459d80a2cc48ba5c5b",
+        "excerpt": "We’re introducing GPT-6.3 Astra, our new flagship model for your hardest work.",
+        "checked_at": "2026-12-12T15:38:30+00:00"
+      },
+      {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "official": false,
+        "source_id": "verge-ai",
+        "raw_date": "2026-12-11T14:00:00-05:00",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "c3054c8c2803ff60805a1c17f48c4648eac1e502511034e1288cee438ad30953",
+        "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re",
+        "checked_at": "2026-12-12T15:38:30+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
     "model": "Kimi K4",
     "vendor": "月之暗面 Kimi",
     "score": 40,
