@@ -1976,9 +1976,9 @@
     "checked_at": "2026-12-05T09:09:44+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNHJnVG10QnBKbnBGWXFreHJyUElwcUJCa0hKcXRjTHdHckVaT0ZqRFdncUJWMzZpQ1ZXQ2pVeU01VFB3MlE4MFZHdFNjNnc5RXF1YTFnU1JSRlMydlZ2bTZib2RZZmc?oc=5": {
-    "fingerprint": "dcb9613d90181ea6420883bf5237e32e02b1e064a61c2813a5dcc575694de71c",
+    "fingerprint": "17577ca0130e89af9778ce0bda7e5f1bcc881b7a47d04d76417a2f68b104f54b",
     "completed": true,
-    "checked_at": "2026-12-05T09:09:44+00:00"
+    "checked_at": "2026-12-13T14:29:50+00:00"
   },
   "minimax-research|https://www.minimax.io/blog/m4": {
     "fingerprint": "fd250d8b439459b5d5a3caba14aac74ad5e1749afcae0350cdb3ed6999887d6d",
@@ -2112,9 +2112,8 @@
   },
   "openai-rss|https://openai.com/index/introducing-gpt-6-3-astra": {
     "fingerprint": "924ef9bfe0f537a52b9a1e15af6536fd74b3d5a681931c05075b8950f276a491",
-    "completed": false,
-    "checked_at": "2026-12-12T15:38:30+00:00",
-    "pending_rechecks": 0
+    "completed": true,
+    "checked_at": "2026-12-13T14:29:50+00:00"
   },
   "openai-rss|https://openai.com/business/customer-stories/mozilla-firefox-security": {
     "fingerprint": "7d76b0e87fd72d68b18221235187811ede6d8d7cc0bd1cc9bab8f774fc62a937",
