@@ -1678,20 +1678,23 @@
     "important_minor": false,
     "title_announcement": true,
     "reasons": [
-      "原线索对应 HySparse2 架构研究；原始论文 arXiv:2609.26368 于2026-09-22提交，讨论两级KV共享注意力，并在80B-A3B模型上进行实验，不是MiMo-V3模型正式公开可用公告。排除该技术报道，论文提交日和9月23/24日新闻日均不当作模型首发；不据此断言未来MiMo-V3不存在。 当前这条证据已审核且不予发布；模型级候选保留待证，等待独立官方首发与日期，避免永久压制未来真实发布。"
+      "需确认旗舰级或里程碑意义。",
+      "发布日期未核实；需确认官方日期口径。",
+      "新闻仅作发现线索，必须补充官方来源。",
+      "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": null,
-    "published_at": null,
-    "date_precision": "unknown",
-    "date_provenance": "manual-unverified",
+    "release_date": "2026-12-01",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "news-rss",
     "date_verified": false,
     "id": "ecc8228545615763ad89",
     "official": false,
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkZha1VCUzg1Q3IwWmk4OWhmdEFHVU5CSU9rYUhtbzJfWE1HTF9IcXJfUzR4NUFaX1NfbmVGZm9zbDRWSW5TdVJkWTd5S1lZa2VaNXpaSE1DMzBtNnpxTnNWZU1IcW1WZjhkSUYzbHk1QlJDczNjdURJZWRpdzV0ODlIRVo2ejg?oc=5",
-    "source_title": "小米MiMo-V3全新架构核心技术HySparse2正式发布 百万Token下预填充算力降低5倍 - 新浪财经",
-    "summary": "MiMo-V3：架构研究不能证实独立型号发布，无核实日期。",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84SnVnZmI5V2Zpc0J3Z2pLOG1TdS1mR3J4ODU1WkYxS2hndUVhZGxUeTZhWWN1SGJJVjRKd3ZwcEdJYjByQ29YY1NTRDlRaGhiMGFXTkxn?oc=5",
+    "source_title": "复现DeepSeek时发现小米MiMo-V3新线索,或已临近发布! - QQ News",
+    "summary": "小米 MiMo 发布 MiMo-V3；具体里程碑意义待审核。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-10-10T07:12:58+00:00",
+    "last_seen": "2026-12-16T12:28:56+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kWDJ2VlhNYVBfQ3NmV1gzWkRGRjI3UnBrQUZyd3pCZUNXZzBXY1dNMEgxQ0ZOekluS2h5dzJodGh3dGJyZURWOW1xb3NyQkZQUHM3YlNabw?oc=5",
@@ -1716,6 +1719,18 @@
         "sha256": "7f12e31951e8a2086356486f36cca265a47a3d0577078d391b797a22edc25f83",
         "excerpt": "小米MiMo-V3全新架构核心技术HySparse2正式发布 百万Token下预填充算力降低5倍 新浪财经",
         "checked_at": "2026-10-10T07:12:58+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84SnVnZmI5V2Zpc0J3Z2pLOG1TdS1mR3J4ODU1WkYxS2hndUVhZGxUeTZhWWN1SGJJVjRKd3ZwcEdJYjByQ29YY1NTRDlRaGhiMGFXTkxn?oc=5",
+        "title": "复现DeepSeek时发现小米MiMo-V3新线索,或已临近发布! - QQ News",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "208169ab435b93001bbec248132132962d30c72eb5f24a8143e1432ddb136d36",
+        "excerpt": "复现DeepSeek时发现小米MiMo-V3新线索,或已临近发布! QQ News",
+        "checked_at": "2026-12-16T12:28:56+00:00"
       }
     ],
     "reviewed_at": "2026-12-09T04:47:22+00:00",
@@ -1725,35 +1740,7 @@
       "https://mimo.mi.com/docs/zh-CN/updates/model#2026-09-22-mimo-v26-系列发布",
       "https://mimo.xiaomi.com/",
       "https://arxiv.org/abs/2609.26368"
-    ],
-    "review_checks": [
-      {
-        "url": "https://mimo.mi.com/docs/zh-CN/updates/model#2026-09-22-mimo-v26-系列发布",
-        "checked_at": "2026-10-26T07:59:31+00:00",
-        "method": "official-page-read"
-      },
-      {
-        "url": "https://mimo.xiaomi.com/",
-        "checked_at": "2026-10-26T07:59:31+00:00",
-        "method": "official-page-read"
-      },
-      {
-        "url": "https://arxiv.org/abs/2609.26368",
-        "checked_at": "2026-10-26T08:01:48+00:00",
-        "method": "primary-research-read"
-      },
-      {
-        "url": "https://mimo.mi.com/docs/zh-CN/updates/model",
-        "checked_at": "2026-12-09T04:47:22+00:00",
-        "method": "official-page-read"
-      }
-    ],
-    "review_findings": [
-      "HySparse2原始论文为架构研究并描述80B-A3B实验，不构成MiMo-V3正式模型发布。",
-      "官方模型日志与研究主页未能补充本线索所需的模型首发证据。"
-    ],
-    "date_note": "原新闻日期仅用于发现；本次未核实正式模型发布日期。",
-    "current_evidence_decision": "excluded"
+    ]
   },
   {
     "status": "rejected",
