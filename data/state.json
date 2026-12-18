@@ -2091,9 +2091,9 @@
     "checked_at": "2026-12-10T15:25:48+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdU1CVlB2TGVTSFdoWmRWLVBLUkRRU1pobTNqOXdFTnhnbVpqNGZ0UnpZV1Z2YVRvWDVLOXdQa2dNQV8zcy11cTI0YlFyTTNXRFFMTWprS3ZNM0JXdnJUak5rNUk?oc=5": {
-    "fingerprint": "d0655d3160f1cde4b7bcb384be401544d79f88c40fa09e5310534c3a95a45b21",
+    "fingerprint": "383618845aa59232fd35faa831ac4b24c67651c8feccfa8491a8656a99bbc7f0",
     "completed": true,
-    "checked_at": "2026-12-10T15:25:48+00:00"
+    "checked_at": "2026-12-18T06:40:55+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kaXEzZTRFMWZCQzRDc2hwcVFKMGVCNEFxWnRtenUzbjJ4RlpaX0NHSTJqRTdsN2ItcXZBbWtsblhIcDZwV01mTzZ1MXJBajdJZ0dfRnNEOE04VzA?oc=5": {
     "fingerprint": "612b79dfb01baa806ca3cda1ccfb88b273d393eb4dc9353292d0354db5b4f8ea",
@@ -2166,9 +2166,9 @@
     "checked_at": "2026-12-15T20:22:47+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CR0lfOXZDUmFmTkhpR3JOaC1JMG9rMG03a2hqaXZDZ3IwN0JKanlIcmJ2QjJUa0lmYUpSei1KRVRzSnd6eFVtc2ZQWQ?oc=5": {
-    "fingerprint": "44f263f0300de10cb91d29f8edfa367faea84ab32ff72f4e8ebe7b711ee54548",
+    "fingerprint": "5fe24a6baba7f7957855bc13f2d52642247ffcf0fc191b3a57914e0fe02bb804",
     "completed": true,
-    "checked_at": "2026-12-15T20:22:47+00:00"
+    "checked_at": "2026-12-18T06:40:55+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWxabVd0eG41TlNLbFdfVDByRmZNX2pmeTRpa09EanRtS0xyRTlEeV9RMU9GMVBPRFhTazFHcWFQVTE1RjFySVNYbVdqYllBYnB0QjVWUGI4akJIcU91b1BWOWVCWVQ0SFMyaHFzSjVtT1pjX1Z6eWUxQVpBYmlkN3hkZmdLcVN6?oc=5": {
     "fingerprint": "fc81000b05dfcf655554aca8ffab06ef45560cb996c3b2da285dec08f0947822",
@@ -2204,5 +2204,20 @@
     "fingerprint": "b61e9351c7f156dd596fd6b8e7b0cc3cf1f8b81d96df1ffb2799eb37c93262b6",
     "completed": true,
     "checked_at": "2026-12-17T07:20:59+00:00"
+  },
+  "google-ai|https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+    "fingerprint": "677db04d41b192e4e4d035869ad79d97d81c7f58781f922ef8adb5f67a487ee1",
+    "completed": true,
+    "checked_at": "2026-12-18T06:40:55+00:00"
+  },
+  "verge-ai|https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
+    "fingerprint": "639148ca12dcf7f8bf72309924c89e5b6db7f4f291e5f4c428a5fe962ce0c1ac",
+    "completed": true,
+    "checked_at": "2026-12-18T06:40:55+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TQnVGQ3d1U3dkaHExdGdranVnWmg1dVRfbzFVZmhsRWpYVld1TWR5Rm03UVhzYnR4bk45dDhaQXg5WjZONk1reVJuMUlqc28zT3BxbHVJUHlXZW8?oc=5": {
+    "fingerprint": "480b4c80ec3c3bd3038336fc549b75ffa8f2acc4737c59367a3e42f5c88e0b86",
+    "completed": true,
+    "checked_at": "2026-12-18T06:40:55+00:00"
   }
 }
