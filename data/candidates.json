@@ -1,5 +1,39 @@
 [
   {
+    "status": "pending",
+    "model": "Introducing Gemini Helium",
+    "vendor": "Google",
+    "score": 40,
+    "title_announcement": false,
+    "reasons": [
+      "未知命名：需确认是否为通用旗舰模型及规范模型名。"
+    ],
+    "release_date": "2026-12-19",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "date_precision": "timestamp",
+    "id": "c800b2274261fe08377d",
+    "official": true,
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "source_title": "Introducing Gemini Helium",
+    "summary": "Google 发布 Introducing Gemini Helium；具体里程碑意义待审核。",
+    "first_seen": "2026-12-19T06:21:32+00:00",
+    "last_seen": "2026-12-19T06:21:32+00:00",
+    "evidence": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "title": "Introducing Gemini Helium",
+        "official": true,
+        "source_id": "google-models",
+        "raw_date": "2026-12-18T16:00:00+00:00",
+        "date_provenance": "official-article",
+        "date_verified": true,
+        "sha256": "b6c2465bca938ae5ff58cd5847c7d9626f3088469133680ba9f0d97f31b86c73",
+        "excerpt": "Introducing Gemini Helium Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link Bringing best-in-class intelligence with speed and efficiency for high volume workflows Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're intro",
+        "checked_at": "2026-12-19T06:21:32+00:00"
+      }
+    ]
+  },
+  {
     "status": "approved",
     "model": "GPT-6.3 Astra",
     "vendor": "OpenAI",
@@ -1472,7 +1506,7 @@
     "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
     "summary": "DeepSeek V4.1 Pro：官方提及未来上线，未给日期。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-09T12:52:07+00:00",
+    "last_seen": "2026-12-19T06:21:32+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1631,18 +1665,6 @@
         "checked_at": "2026-12-04T02:01:53+00:00"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5",
-        "title": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 - 驱动之家",
-        "official": false,
-        "source_id": "china-news-discovery",
-        "raw_date": "Thu, 03 Dec 2026 12:54:00 GMT",
-        "date_provenance": "news-rss",
-        "date_verified": false,
-        "sha256": "7a305c76a160c99b6a4d904e154038033ed5e0a85cd6ae020e053229819d7540",
-        "excerpt": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 驱动之家",
-        "checked_at": "2026-12-05T03:04:54+00:00"
-      },
-      {
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56OHRvWjFLYmo5alprQ2RhdmZtWW5DTEIwSnNQaHlDSUJ2WFFJdUR5MW94V0xqc1ZLaFZDRW5sV3Z6Q0lpNGQyUUpZVjNod3FadGRReVk1SHlNS3lNWXlpbFVsQklYd3FWOGh5YjhxNE1DM2hiNF8xbEppMWY?oc=5",
         "title": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 - OrcaRouter",
         "official": false,
@@ -1653,6 +1675,18 @@
         "sha256": "35de7d5fb6566eb7f30ff28d793326ce1158ad79fdae4edf9cfc932ae7347395",
         "excerpt": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 OrcaRouter",
         "checked_at": "2026-12-09T12:52:07+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5",
+        "title": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 - 驱动之家",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "7a305c76a160c99b6a4d904e154038033ed5e0a85cd6ae020e053229819d7540",
+        "excerpt": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 驱动之家",
+        "checked_at": "2026-12-19T06:21:32+00:00"
       }
     ],
     "reviewed_at": "2026-12-09T04:47:22+00:00",
