@@ -2228,8 +2228,8 @@
   "google-models|https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": {
     "fingerprint": "8404c687f25328369c5a8948a5dcb9abd74860cc1de55d5cceadd9b81ed1fef9",
     "completed": false,
-    "checked_at": "2026-12-19T06:21:32+00:00",
-    "pending_rechecks": 0
+    "checked_at": "2026-12-20T06:28:37+00:00",
+    "pending_rechecks": 1
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RSjdRaXRIY1BGdVQtemZyRU1Lc0JUVVpMc2F0Rm1SUHJtRjI1V24zVlBENktJa2JlZlRrSUpHVEUteEdaeDhnejVBcFhXYllxd0VOSzRJOGlSMDA?oc=5": {
     "fingerprint": "5f0f04351bdf568bebfdad1029d6472bfb82fbab7bb4cd42f7348e66b41fc130",
@@ -2240,5 +2240,10 @@
     "fingerprint": "85621e9d4ce56b5d724080eb50bfb5ff2718371ef174535e3a2c45c6508dcdf2",
     "completed": true,
     "checked_at": "2026-12-19T06:21:32+00:00"
+  },
+  "china-news-discovery|https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjFHTFB4RVBSOFkzRTB1Rjh6Z18wV21va096NGl5bTh6OEQ5NXJwU0dCb09zSXU0T2Z4ZHBPUS1uWEpaQ0xoMVlDdTN2OHRfaHlQSzZvdzI2WUg1ZHJ3ekxOdVNFY3JweTVYcjFza3IwQkVPendxWE1IUnMyRUJzSUxzQUUxcHVMdWpZcnJLZkJaZFRiOUxxeExIZ0g?oc=5": {
+    "fingerprint": "23f20a53838bbfba3f3945fd760d1836700881215bc31c67cecaf149756ecba4",
+    "completed": true,
+    "checked_at": "2026-12-20T06:28:37+00:00"
   }
 }
