@@ -1,6 +1,123 @@
 [
   {
     "status": "pending",
+    "model": "GPT-6.3",
+    "vendor": "OpenAI",
+    "score": 55,
+    "important_minor": false,
+    "title_announcement": false,
+    "reasons": [
+      "未确认已经发布/可用。",
+      "需确认旗舰级或里程碑意义。",
+      "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
+      "标题不是明确发布公告，需排除使用案例或后续报道。"
+    ],
+    "release_date": "2026-12-21",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "official-rss",
+    "date_verified": true,
+    "id": "c22cb17a4662aab0c6dd",
+    "official": true,
+    "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "OpenAI 发布 GPT-6.3；具体里程碑意义待审核。",
+    "first_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-22T07:36:06+00:00",
+    "evidence": [
+      {
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "official": true,
+        "source_id": "openai-rss",
+        "raw_date": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "date_provenance": "official-rss",
+        "date_verified": true,
+        "sha256": "9d6f1195b34805c45cbb98dadce2bc1973b00d3642b3ee4e39747de92d8caa29",
+        "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "checked_at": "2026-12-22T07:36:06+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
+    "model": "Claude Opus 5.6",
+    "vendor": "Anthropic",
+    "score": 85,
+    "important_minor": true,
+    "title_announcement": false,
+    "reasons": [
+      "发布日期未核实；需确认官方日期口径。",
+      "标题不是明确发布公告，需排除使用案例或后续报道。"
+    ],
+    "release_date": "2026-12-21",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "unverified-listing",
+    "date_verified": false,
+    "id": "16093f65acff1cf03a6f",
+    "official": true,
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source_title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "summary": "Anthropic 发布 Claude Opus 5.6；官方将其定位为新一代或旗舰模型。",
+    "first_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-22T07:36:06+00:00",
+    "evidence": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+        "official": true,
+        "source_id": "anthropic-news",
+        "raw_date": "Dec 21, 2026",
+        "date_provenance": "unverified-listing",
+        "date_verified": false,
+        "sha256": "805f84d89020255ebb20af09da69625de9ce9bcffe86b1eb5645fe64a24b7596",
+        "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 Skip intro Scroll down 01 Introduction Published Dec 21, 2026 Category Announcements Topics Claude Opus Claude Sonnet We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5",
+        "checked_at": "2026-12-22T07:36:06+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
+    "model": "Kimi K3.2",
+    "vendor": "月之暗面 Kimi",
+    "score": 75,
+    "important_minor": false,
+    "title_announcement": false,
+    "reasons": [
+      "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
+      "发布日期未核实；需确认官方日期口径。",
+      "标题不是明确发布公告，需排除使用案例或后续报道。"
+    ],
+    "release_date": "2026-12-22",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "unverified-listing",
+    "date_verified": false,
+    "id": "f88cf4c170c50395516c",
+    "official": true,
+    "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "source_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+    "summary": "月之暗面 Kimi 发布 Kimi K3.2；官方将其定位为新一代或旗舰模型。",
+    "first_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-22T07:36:06+00:00",
+    "evidence": [
+      {
+        "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+        "official": true,
+        "source_id": "kimi-blog",
+        "raw_date": "2026-12-22",
+        "date_provenance": "unverified-listing",
+        "date_verified": false,
+        "sha256": "70745eebc53d69e8368424b99ed9fb455481b8bc3fd6d23b15b596dd8b414d28",
+        "excerpt": "Scroll to explore Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work Since the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use. Today, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency. With",
+        "checked_at": "2026-12-22T07:36:06+00:00"
+      }
+    ]
+  },
+  {
+    "status": "pending",
     "model": "Introducing Gemini Helium",
     "vendor": "Google",
     "score": 40,
@@ -17,7 +134,7 @@
     "source_title": "Introducing Gemini Helium",
     "summary": "Google 发布 Introducing Gemini Helium；具体里程碑意义待审核。",
     "first_seen": "2026-12-19T06:21:32+00:00",
-    "last_seen": "2026-12-20T06:28:37+00:00",
+    "last_seen": "2026-12-22T07:36:06+00:00",
     "evidence": [
       {
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
@@ -29,7 +146,7 @@
         "date_verified": true,
         "sha256": "b6c2465bca938ae5ff58cd5847c7d9626f3088469133680ba9f0d97f31b86c73",
         "excerpt": "Introducing Gemini Helium Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link Bringing best-in-class intelligence with speed and efficiency for high volume workflows Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're intro",
-        "checked_at": "2026-12-20T06:28:37+00:00"
+        "checked_at": "2026-12-22T07:36:06+00:00"
       }
     ]
   },
@@ -1495,18 +1612,18 @@
       "新闻仅作发现线索，必须补充官方来源。",
       "正文未验证或只有目录/仓库信息。"
     ],
-    "release_date": null,
-    "published_at": null,
-    "date_precision": "unknown",
-    "date_provenance": "manual-unverified",
+    "release_date": "2026-12-04",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "date_precision": "timestamp",
+    "date_provenance": "news-rss",
     "date_verified": false,
     "id": "aa2c54afb591879de0cd",
     "official": false,
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VSHhETmdVZ2VFU0xSYVhCQ2RBSUZQUHNMTFg3b0V2d2FkNDk3bHp2XzZKUFdYTFFlVkgxdXFVWFZoeV9JUExUb2hIdXV2eXcwc1N0TkVkUXU?oc=5",
-    "source_title": "DeepSeek V4.1 Pro被指12月发布:摆脱NVIDIA、拥抱国产AI芯片倒计时 - 驱动之家",
-    "summary": "DeepSeek V4.1 Pro：官方提及未来上线，未给日期。",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
+    "source_title": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 - OrcaRouter",
+    "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-19T06:21:32+00:00",
+    "last_seen": "2026-12-22T07:36:06+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1687,6 +1804,30 @@
         "sha256": "7a305c76a160c99b6a4d904e154038033ed5e0a85cd6ae020e053229819d7540",
         "excerpt": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 驱动之家",
         "checked_at": "2026-12-19T06:21:32+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OUl9WVmZNQk9RVjRBLUtMd3NjUGwxazBNVHhKcTB1bGw0dkFBZHFYTnljdzlSV2FDR1JMXy1ZUmFZdllhTDZCd1RkUlJNMllzSHp5VEJIM0dfX2duV0RPZThubmR5TUlRTjl5ZGJXc0gySHRXbUl3RQ?oc=5",
+        "title": "INTELLECT-4 对比 DeepSeek V4.1 Pro:一个已发布,一个只是名字 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Mon, 21 Dec 2026 10:28:37 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "c8924fe5ec40a4a0021b8e85a1faaa45dcf8ecd5be105f8b5e5106a59e8beca6",
+        "excerpt": "INTELLECT-4 对比 DeepSeek V4.1 Pro:一个已发布,一个只是名字 OrcaRouter",
+        "checked_at": "2026-12-22T07:36:06+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
+        "title": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Fri, 04 Dec 2026 08:00:00 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "51ee1dde7c2fbf1ded12d3649dc43cd6779b3c721757077836163e9292bb1582",
+        "excerpt": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 OrcaRouter",
+        "checked_at": "2026-12-22T07:36:06+00:00"
       }
     ],
     "reviewed_at": "2026-12-09T04:47:22+00:00",
@@ -1695,13 +1836,6 @@
     "reviewed_sources": [
       "https://www.deepseek.com/en/news/",
       "https://api-docs.deepseek.com/zh-cn/news/news260910/"
-    ],
-    "review_checks": [
-      {
-        "url": "https://api-docs.deepseek.com/zh-cn/news/news260910/",
-        "checked_at": "2026-12-09T04:47:22+00:00",
-        "method": "official-page-read"
-      }
     ]
   },
   {
