@@ -23,7 +23,7 @@
     "source_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "summary": "OpenAI 发布 GPT-6.3；具体里程碑意义待审核。",
     "first_seen": "2026-12-22T07:36:06+00:00",
-    "last_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
       {
         "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -35,7 +35,7 @@
         "date_verified": true,
         "sha256": "9d6f1195b34805c45cbb98dadce2bc1973b00d3642b3ee4e39747de92d8caa29",
         "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-        "checked_at": "2026-12-22T07:36:06+00:00"
+        "checked_at": "2026-12-24T07:28:56+00:00"
       }
     ]
   },
@@ -61,7 +61,7 @@
     "source_title": "Claude Opus 5.6 and Claude Sonnet 5.6",
     "summary": "Anthropic 发布 Claude Opus 5.6；官方将其定位为新一代或旗舰模型。",
     "first_seen": "2026-12-22T07:36:06+00:00",
-    "last_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
       {
         "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -71,9 +71,9 @@
         "raw_date": "Dec 21, 2026",
         "date_provenance": "unverified-listing",
         "date_verified": false,
-        "sha256": "805f84d89020255ebb20af09da69625de9ce9bcffe86b1eb5645fe64a24b7596",
+        "sha256": "325c88b1ab271ef52bf57d4033bac8fdda4df390bc37bacc7197e8b6b11fcac4",
         "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 Skip intro Scroll down 01 Introduction Published Dec 21, 2026 Category Announcements Topics Claude Opus Claude Sonnet We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5",
-        "checked_at": "2026-12-22T07:36:06+00:00"
+        "checked_at": "2026-12-24T07:28:56+00:00"
       }
     ]
   },
@@ -100,7 +100,7 @@
     "source_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
     "summary": "月之暗面 Kimi 发布 Kimi K3.2；官方将其定位为新一代或旗舰模型。",
     "first_seen": "2026-12-22T07:36:06+00:00",
-    "last_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
       {
         "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
@@ -112,7 +112,43 @@
         "date_verified": false,
         "sha256": "70745eebc53d69e8368424b99ed9fb455481b8bc3fd6d23b15b596dd8b414d28",
         "excerpt": "Scroll to explore Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work Since the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use. Today, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency. With",
-        "checked_at": "2026-12-22T07:36:06+00:00"
+        "checked_at": "2026-12-24T07:28:56+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zSXVLU3kxdUZ2b292Unh0V0d1Uk5NUzhHLVBzMWFzQWVjMzlrMG1iZ2pVaGRCR3F0WHM0VnZLNmd4aTE4c0VKczVkbUJwVmd2RXZSSGp3?oc=5",
+        "title": "Kimi K3.2 Flash发布 适配昇腾、平头哥等国产芯片 - QQ News",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Tue, 22 Dec 2026 02:27:19 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "c1366d5179ecd5ab527d50785e43772fdbb7379051eba8edf3478fa5c6e487e1",
+        "excerpt": "Kimi K3.2 Flash发布 适配昇腾、平头哥等国产芯片 QQ News",
+        "checked_at": "2026-12-24T07:28:56+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzcXhlOWtwS25YQUY3VUJBZjlRT3NxOGN5Z0hQLUZ4ZldQN1dFdUkxbEtIQW5BLXZtN2xzUUpqNzlaYnNRR0Q5Q0RwMS1kNzd5bnh1V05IMHZCNk1RYjVyUnkwaFBBQ1ZE?oc=5",
+        "title": "Kimi K3.2 Flash发布,月之暗面首款Flash模型 - 三易生活",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 23 Dec 2026 11:34:03 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "0d79521249bd602036b5ef0b243c3affed1550df491464cea19b2c1229205da7",
+        "excerpt": "Kimi K3.2 Flash发布,月之暗面首款Flash模型 三易生活",
+        "checked_at": "2026-12-24T07:28:56+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtR253ZVFTY0l4Tm4zYXQxdjlIMWNURGJXSnF4Y3hnQVlMTnlVZ2czTUFUb3VqcGlnWkpVYzFIc3lUT05vZEZseEFTZw?oc=5",
+        "title": "月之暗面发布 Kimi K3.2 Flash,面向高频任务降低模型调用成本 - https://www.me.news/",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 23 Dec 2026 05:44:46 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "d6898f463f3e7492354174f377ada3594b847d210c3a24e078897ac0725c7920",
+        "excerpt": "月之暗面发布 Kimi K3.2 Flash,面向高频任务降低模型调用成本 https://www.me.news/",
+        "checked_at": "2026-12-24T07:28:56+00:00"
       }
     ]
   },
@@ -1620,10 +1656,10 @@
     "id": "aa2c54afb591879de0cd",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
-    "source_title": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 - OrcaRouter",
+    "source_title": "SubQ Savant 对比 DeepSeek V4.1 Pro:只有一款已发布 - OrcaRouter",
     "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-22T07:36:06+00:00",
+    "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1819,15 +1855,15 @@
       },
       {
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
-        "title": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 - OrcaRouter",
+        "title": "SubQ Savant 对比 DeepSeek V4.1 Pro:只有一款已发布 - OrcaRouter",
         "official": false,
         "source_id": "china-news-discovery",
         "raw_date": "Fri, 04 Dec 2026 08:00:00 GMT",
         "date_provenance": "news-rss",
         "date_verified": false,
-        "sha256": "51ee1dde7c2fbf1ded12d3649dc43cd6779b3c721757077836163e9292bb1582",
-        "excerpt": "SubQ Savant 对比 DeepSeek V4.1 Pro:仅一款已发布 OrcaRouter",
-        "checked_at": "2026-12-22T07:36:06+00:00"
+        "sha256": "5f86fe9bf599ccec670762db625b5831c9a130e83e6437b1d73187ce9ec58604",
+        "excerpt": "SubQ Savant 对比 DeepSeek V4.1 Pro:只有一款已发布 OrcaRouter",
+        "checked_at": "2026-12-24T07:28:56+00:00"
       }
     ],
     "reviewed_at": "2026-12-09T04:47:22+00:00",
