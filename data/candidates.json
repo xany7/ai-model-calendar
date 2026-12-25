@@ -100,7 +100,7 @@
     "source_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
     "summary": "月之暗面 Kimi 发布 Kimi K3.2；官方将其定位为新一代或旗舰模型。",
     "first_seen": "2026-12-22T07:36:06+00:00",
-    "last_seen": "2026-12-24T07:28:56+00:00",
+    "last_seen": "2026-12-25T07:43:03+00:00",
     "evidence": [
       {
         "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
@@ -149,6 +149,18 @@
         "sha256": "d6898f463f3e7492354174f377ada3594b847d210c3a24e078897ac0725c7920",
         "excerpt": "月之暗面发布 Kimi K3.2 Flash,面向高频任务降低模型调用成本 https://www.me.news/",
         "checked_at": "2026-12-24T07:28:56+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wYk13alFVN1JIOGFHUW5HUXRmX2RmaGRrMWozZ0dqSWpnempzTUZPcUlBUGdkU3JEaXN3c254d1NoVFBQbE0zbTJjSllsZWpEa2tBSm9rQk55TUFGQVZycmY2bDFTdG5MRGxFZg?oc=5",
+        "title": "Kimi K3.2 Flash 发布:100 万上下文,输入 $0.30,AA 43 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Thu, 24 Dec 2026 17:16:37 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "22d8cbbdb00115c8c316a30cd6b87c7366b2c8e93f9caaea67c88f1eeb20d93a",
+        "excerpt": "Kimi K3.2 Flash 发布:100 万上下文,输入 $0.30,AA 43 OrcaRouter",
+        "checked_at": "2026-12-25T07:43:03+00:00"
       }
     ]
   },
