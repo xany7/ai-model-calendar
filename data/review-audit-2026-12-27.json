@@ -1,0 +1,98 @@
+{
+  "reviewed_at": "2026-12-27T02:55:52+00:00",
+  "reviewed_by": "RanX",
+  "base": "6443514bd83e2ee1f0696bcec3bec2df3c13a266",
+  "approved": [
+    {
+      "id": "16093f65acff1cf03a6f",
+      "vendor": "Anthropic",
+      "model": "Claude Opus 5.6 / Sonnet 5.6",
+      "release_date": "2026-12-21",
+      "published_at": null,
+      "date_precision": "reviewed-date",
+      "date_provenance": "manual-official-review",
+      "date_verified": true,
+      "date_note": "官方正文 Published Dec 21, 2026，Availability 确认两模型；无精确时刻，使用官方公告日。",
+      "summary": "Anthropic 同日发布 Opus 5.6 与 Sonnet 5.6，均已在 Claude 和 API 可用，编程、分析、设计等能力升级。",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sources": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://www.anthropic.com/claude/opus",
+        "https://www.anthropic.com/claude/sonnet"
+      ],
+      "milestone_reason": "官方同场发布两款通用模型；Opus 5.6 相较 5.5 明确提升视觉、空间及复杂工作能力，Sonnet 5.6 亦有实质能力升级；合并为一个里程碑。",
+      "reviewed_by": "RanX",
+      "created_at": "2026-12-27T02:55:52+00:00",
+      "updated_at": "2026-12-27T02:55:52+00:00",
+      "sequence": 0,
+      "status": "confirmed",
+      "model_aliases": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ]
+    },
+    {
+      "id": "f666c9ae13cc1ec6b38d",
+      "vendor": "阶跃星辰",
+      "model": "Step 5",
+      "release_date": "2026-09-20",
+      "published_at": null,
+      "date_precision": "reviewed-date",
+      "date_provenance": "manual-official-review",
+      "date_verified": true,
+      "date_note": "9 月 20 日官方公告及博客确认产品/API 当天可用；12 月 1 日同系列正式发布。无精确时间。",
+      "summary": "阶跃星辰首发旗舰 Step 5 Preview，产品和 API 当日可用；12 月 1 日升级为正式 Step 5，不另记事件。",
+      "source_url": "https://www.stepfun.com/news/step-5-preview",
+      "sources": [
+        "https://www.stepfun.com/news/step-5-preview",
+        "https://www.stepfun.com/step-5-preview/",
+        "https://www.stepfun.com/news/step-5",
+        "https://www.stepfun.com/step-5/"
+      ],
+      "milestone_reason": "官方确认面向专业知识与长程智能体的新一代旗舰；公开可用预览符合首发口径，正式升级合并。",
+      "reviewed_by": "RanX",
+      "created_at": "2026-12-27T02:55:52+00:00",
+      "updated_at": "2026-12-27T02:55:52+00:00",
+      "sequence": 0,
+      "status": "confirmed",
+      "model_aliases": [
+        "Step 5 Preview"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "id": "c22cb17a4662aab0c6dd",
+      "reason": "OpenAI 12/21 Hebbia 客户案例使用 GPT-6.3 Astra，并非模型新发布；12/12 北京时间首次发布已入历。"
+    },
+    {
+      "id": "c800b2274261fe08377d",
+      "reason": "Google 12/18 官方公告的 Gemini Helium 主打高速和效率、高频工作流；并非独立通用旗舰，不在本日历收录口径。"
+    },
+    {
+      "id": "f88cf4c170c50395516c",
+      "reason": "Kimi K3.2 Flash 为官方首个小型效率 Flash 型号，不是旗舰里程碑。12/21 Kimi Code 可用、12/22 博客介绍、12/23 方舟接入；原厂 API 尚未上线。"
+    }
+  ],
+  "retained_pending": [
+    {
+      "id": "16d7bc961c5ba9856995",
+      "reason": "12/09、12/25 均为第三方报道日期，不是发布日。"
+    },
+    {
+      "id": "aa2c54afb591879de0cd",
+      "reason": "9/10 官方 V4.1 Flash 公告提及后续 V4.1 Pro，未定日；媒体日期不能视为正式发布。"
+    },
+    {
+      "id": "ecc8228545615763ad89",
+      "reason": "12/01 是媒体报道日期，并非官方确定的发布日期。"
+    }
+  ],
+  "new_pending": "6101ff2be91ebeaab65a",
+  "notes": [
+    "StepFun 官方新闻入口实际现有链接解析失败，暂不加入未经验证的定时采集源；本轮手工补录、增加厂商筛选和别名。",
+    "Ling-3.3-flash 12/26 官方已开源，但蚂蚁不在现行厂商范围、为效率档，不收录。https://developer.ant-ling.com/en/docs/getting-started/changelog",
+    "Step 5 Pro 12/1 官宣后训练中，无发布日，不写入正式事件。",
+    "历史事件未修改。"
+  ]
+}

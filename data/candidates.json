@@ -1,7 +1,77 @@
 [
   {
+    "id": "6101ff2be91ebeaab65a",
     "status": "pending",
-    "model": "GPT-6.3",
+    "model": "Seed 2.2 Turbo",
+    "vendor": "字节豆包",
+    "official": true,
+    "score": 75,
+    "title_announcement": true,
+    "important_minor": false,
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "manual-official-review",
+    "date_verified": false,
+    "summary": "官方 TRAE 企业版 12/15 加入此型号，12/16 大会发布，12/23 Agent Plan 接入；已确认有独立型号，但仍待核是否达到旗舰/重要版本收录门槛。",
+    "source_url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+    "source_title": "火山引擎 FORCE 大会发布 Seed 2.2 Turbo",
+    "first_seen": "2026-12-27T02:55:52+00:00",
+    "last_seen": "2026-12-27T02:55:52+00:00",
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "review_required": true,
+    "reasons": [
+      "官方已明确独立型号，需核实最早公开可用范围及是否为通用旗舰/重要能力跃迁；Turbo 效率档不因名称自动收录。",
+      "12/15 TRAE 企业版为最早已核渠道记录，12/16 大会官宣，12/23 Agent Plan；不把快照 ID 261215 或媒体日期直接作为全球首发。",
+      "此前泛称豆包2.2为媒体推迟报道而被拒，本次准确型号和一手来源另立，原决策保留。"
+    ],
+    "evidence": [
+      {
+        "url": "https://docs.volcengine.com/docs/trae-cn/release-notes?lang=zh",
+        "title": "TRAE 企业版更新日志",
+        "official": true,
+        "source_id": "manual-volcengine-trae",
+        "raw_date": "2026-12-15",
+        "date_provenance": "manual-official-review",
+        "date_verified": true,
+        "excerpt": "12/15 新增系统内置模型 Seed-2.2-Turbo。",
+        "checked_at": "2026-12-27T02:55:52+00:00",
+        "excerpt_sha256": "5ee91633a983fb999a2887b831f65b03df71fe4e0c0f164548e30b2d9d94bb16"
+      },
+      {
+        "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+        "title": "FORCE 2026 上海大会综述",
+        "official": true,
+        "source_id": "manual-volcengine-force",
+        "raw_date": "2026-12-16",
+        "date_provenance": "manual-official-review",
+        "date_verified": true,
+        "excerpt": "最新一代 Seed 2.2 turbo，支持音频输入。",
+        "checked_at": "2026-12-27T02:55:52+00:00",
+        "excerpt_sha256": "bd0423f64359a8baab7f278f8034d629cc2ab82f5613a4d09aa10f050ee15b0b"
+      },
+      {
+        "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release",
+        "title": "方舟 Agent Plan 企业版上线公告",
+        "official": true,
+        "source_id": "manual-volcengine-agent-plan",
+        "raw_date": "2026-12-23",
+        "date_provenance": "manual-official-review",
+        "date_verified": true,
+        "excerpt": "12.23 doubao-seed-2.2-turbo 上线 Agent Plan 企业版。",
+        "checked_at": "2026-12-27T02:55:52+00:00",
+        "excerpt_sha256": "f9112becf07619d6f8c4700ea5846aa0d9c1fff7244f86c2ee8255ad5cb5d497"
+      }
+    ],
+    "prior_rejected_candidate_ids": [
+      "8351fbc656dc66347702",
+      "a87666403e5995254bd3"
+    ]
+  },
+  {
+    "status": "rejected",
+    "model": "GPT-6.3 Astra",
     "vendor": "OpenAI",
     "score": 55,
     "important_minor": false,
@@ -12,16 +82,16 @@
       "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
       "标题不是明确发布公告，需排除使用案例或后续报道。"
     ],
-    "release_date": "2026-12-21",
+    "release_date": null,
     "published_at": null,
-    "date_precision": "official-date-only",
+    "date_precision": "unknown",
     "date_provenance": "official-rss",
-    "date_verified": true,
+    "date_verified": false,
     "id": "c22cb17a4662aab0c6dd",
     "official": true,
     "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "source_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "summary": "OpenAI 发布 GPT-6.3；具体里程碑意义待审核。",
+    "summary": "12 月 21 日客户案例，不是新模型发布日期。",
     "first_seen": "2026-12-22T07:36:06+00:00",
     "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
@@ -37,11 +107,18 @@
         "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
         "checked_at": "2026-12-24T07:28:56+00:00"
       }
-    ]
+    ],
+    "reviewed_sources": [
+      "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "https://openai.com/index/introducing-gpt-6-3-astra"
+    ],
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "OpenAI 12/21 Hebbia 客户案例使用 GPT-6.3 Astra，并非模型新发布；12/12 北京时间首次发布已入历。"
   },
   {
-    "status": "pending",
-    "model": "Claude Opus 5.6",
+    "status": "approved",
+    "model": "Claude Opus 5.6 / Sonnet 5.6",
     "vendor": "Anthropic",
     "score": 85,
     "important_minor": true,
@@ -52,14 +129,14 @@
     ],
     "release_date": "2026-12-21",
     "published_at": null,
-    "date_precision": "official-date-only",
-    "date_provenance": "unverified-listing",
-    "date_verified": false,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
     "id": "16093f65acff1cf03a6f",
     "official": true,
     "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "source_title": "Claude Opus 5.6 and Claude Sonnet 5.6",
-    "summary": "Anthropic 发布 Claude Opus 5.6；官方将其定位为新一代或旗舰模型。",
+    "summary": "Anthropic 同日发布 Opus 5.6 与 Sonnet 5.6，均已在 Claude 和 API 可用，编程、分析、设计等能力升级。",
     "first_seen": "2026-12-22T07:36:06+00:00",
     "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
@@ -75,11 +152,22 @@
         "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 Skip intro Scroll down 01 Introduction Published Dec 21, 2026 Category Announcements Topics Claude Opus Claude Sonnet We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5",
         "checked_at": "2026-12-24T07:28:56+00:00"
       }
-    ]
+    ],
+    "event_id": "16093f65acff1cf03a6f",
+    "date_note": "官方正文 Published Dec 21, 2026，Availability 确认两模型；无精确时刻，使用官方公告日。",
+    "milestone_reason": "官方同场发布两款通用模型；Opus 5.6 相较 5.5 明确提升视觉、空间及复杂工作能力，Sonnet 5.6 亦有实质能力升级；合并为一个里程碑。",
+    "reviewed_sources": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://www.anthropic.com/claude/opus",
+      "https://www.anthropic.com/claude/sonnet"
+    ],
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "官方联发，两款均正式可用；合并一个事件，保留原候选ID。"
   },
   {
-    "status": "pending",
-    "model": "Kimi K3.2",
+    "status": "rejected",
+    "model": "Kimi K3.2 Flash",
     "vendor": "月之暗面 Kimi",
     "score": 75,
     "important_minor": false,
@@ -89,16 +177,16 @@
       "发布日期未核实；需确认官方日期口径。",
       "标题不是明确发布公告，需排除使用案例或后续报道。"
     ],
-    "release_date": "2026-12-22",
+    "release_date": "2026-12-21",
     "published_at": null,
-    "date_precision": "official-date-only",
-    "date_provenance": "unverified-listing",
-    "date_verified": false,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
     "id": "f88cf4c170c50395516c",
     "official": true,
     "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
     "source_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
-    "summary": "月之暗面 Kimi 发布 Kimi K3.2；官方将其定位为新一代或旗舰模型。",
+    "summary": "Kimi Code 官方 12 月 21 日记录 Flash 型号可用；原厂 API 尚未上线。",
     "first_seen": "2026-12-22T07:36:06+00:00",
     "last_seen": "2026-12-25T07:43:03+00:00",
     "evidence": [
@@ -162,11 +250,19 @@
         "excerpt": "Kimi K3.2 Flash 发布:100 万上下文,输入 $0.30,AA 43 OrcaRouter",
         "checked_at": "2026-12-25T07:43:03+00:00"
       }
-    ]
+    ],
+    "reviewed_sources": [
+      "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+      "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart"
+    ],
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "Kimi K3.2 Flash 为官方首个小型效率 Flash 型号，不是旗舰里程碑。12/21 Kimi Code 可用、12/22 博客介绍、12/23 方舟接入；原厂 API 尚未上线。"
   },
   {
-    "status": "pending",
-    "model": "Introducing Gemini Helium",
+    "status": "rejected",
+    "model": "Gemini Helium",
     "vendor": "Google",
     "score": 40,
     "title_announcement": false,
@@ -180,7 +276,7 @@
     "official": true,
     "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
     "source_title": "Introducing Gemini Helium",
-    "summary": "Google 发布 Introducing Gemini Helium；具体里程碑意义待审核。",
+    "summary": "Google 12/18 公布 Gemini Helium，面向高吞吐量效率场景；官方 RSS 16:00 UTC 对应北京时间 12/19。",
     "first_seen": "2026-12-19T06:21:32+00:00",
     "last_seen": "2026-12-22T07:36:06+00:00",
     "evidence": [
@@ -196,7 +292,13 @@
         "excerpt": "Introducing Gemini Helium Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link Bringing best-in-class intelligence with speed and efficiency for high volume workflows Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're intro",
         "checked_at": "2026-12-22T07:36:06+00:00"
       }
-    ]
+    ],
+    "reviewed_sources": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    ],
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "Google 12/18 官方公告的 Gemini Helium 主打高速和效率、高频工作流；并非独立通用旗舰，不在本日历收录口径。"
   },
   {
     "status": "approved",
@@ -263,21 +365,19 @@
     "important_minor": false,
     "title_announcement": true,
     "reasons": [
-      "需确认旗舰级或里程碑意义。",
-      "发布日期未核实；需确认官方日期口径。",
-      "新闻仅作发现线索，必须补充官方来源。",
-      "正文未验证或只有目录/仓库信息。"
+      "12/09、12/25 均为第三方报道日期，不是发布日。",
+      "未核实真实公开可用日期；继续跟踪官方独立发布。"
     ],
-    "release_date": "2026-12-25",
-    "published_at": "2026-12-25T09:23:09+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "unverified-discovery",
     "date_verified": false,
     "id": "16d7bc961c5ba9856995",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqd0J0a2RscnJKTEVJRWpiNWxUYTJ2b2dQR3pYQXhVR253ZzQtOGxXV0IyM2hBX2gyWTdiYUJoS3YzNGFvcWJYZGljM2VBRlphXzVYX281Sl84UURxWWxiaXpEYWpITGZpX0JPVDh3?oc=5",
     "source_title": "Gemini Helium 对比 Kimi K4:Moonshot 发布的是 Flash,而非 K4 - OrcaRouter",
-    "summary": "月之暗面 Kimi 发布 Kimi K4；具体里程碑意义待审核。",
+    "summary": "Kimi K4 尚无官方发布日期或可用证据；12/25 报道明确介绍的是 Flash 而非 K4。",
     "first_seen": "2026-12-10T15:25:48+00:00",
     "last_seen": "2026-12-26T07:20:03+00:00",
     "evidence": [
@@ -305,7 +405,10 @@
         "excerpt": "Gemini Helium 对比 Kimi K4:Moonshot 发布的是 Flash,而非 K4 OrcaRouter",
         "checked_at": "2026-12-26T07:20:03+00:00"
       }
-    ]
+    ],
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
+    "reviewed_by": "RanX",
+    "decision_reason": "12/09、12/25 均为第三方报道日期，不是发布日。"
   },
   {
     "status": "rejected",
@@ -1666,22 +1769,19 @@
     "important_minor": false,
     "title_announcement": true,
     "reasons": [
-      "需确认旗舰级或里程碑意义。",
-      "小版本尚无明确的旗舰定位或重大能力跃迁证据。",
-      "发布日期未核实；需确认官方日期口径。",
-      "新闻仅作发现线索，必须补充官方来源。",
-      "正文未验证或只有目录/仓库信息。"
+      "9/10 官方 V4.1 Flash 公告提及后续 V4.1 Pro，未定日；媒体日期不能视为正式发布。",
+      "未核实真实公开可用日期；继续跟踪官方独立发布。"
     ],
-    "release_date": "2026-12-04",
-    "published_at": "2026-12-04T08:00:00+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "unverified-discovery",
     "date_verified": false,
     "id": "aa2c54afb591879de0cd",
-    "official": false,
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
-    "source_title": "SubQ Savant 对比 DeepSeek V4.1 Pro:只有一款已发布 - OrcaRouter",
-    "summary": "DeepSeek 发布 DeepSeek V4.1 Pro；具体里程碑意义待审核。",
+    "official": true,
+    "source_url": "https://deepseek.com/en/news/deepseek-v4-1-flash/",
+    "source_title": "DeepSeek V4.1 Flash official announcement (V4.1 Pro preview)",
+    "summary": "DeepSeek V4.1 Pro 已由官方预告，仍无确定发布日期或正式上线证据。",
     "first_seen": "2026-10-02T08:24:24+00:00",
     "last_seen": "2026-12-24T07:28:56+00:00",
     "evidence": [
@@ -1888,11 +1988,23 @@
         "sha256": "5f86fe9bf599ccec670762db625b5831c9a130e83e6437b1d73187ce9ec58604",
         "excerpt": "SubQ Savant 对比 DeepSeek V4.1 Pro:只有一款已发布 OrcaRouter",
         "checked_at": "2026-12-24T07:28:56+00:00"
+      },
+      {
+        "url": "https://deepseek.com/en/news/deepseek-v4-1-flash/",
+        "title": "DeepSeek V4.1 Flash official announcement",
+        "official": true,
+        "source_id": "manual-deepseek",
+        "raw_date": "2026-09-10",
+        "date_provenance": "manual-official-review",
+        "date_verified": true,
+        "excerpt": "V4.1 Pro is mentioned as forthcoming, no date given.",
+        "checked_at": "2026-12-27T02:55:52+00:00",
+        "excerpt_sha256": "4533dfb573a3b471ebc1246f35f6e9fa454191c92bcf465e92931f31f48f58f4"
       }
     ],
-    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
     "reviewed_by": "RanX",
-    "decision_reason": "9 月 10 日官方提及未来 V4.1 Pro，未定日；当前 API 旧 Pro 路由至 Flash 不能证明 V4.1 Pro 已上线。",
+    "decision_reason": "9/10 官方 V4.1 Flash 公告提及后续 V4.1 Pro，未定日；媒体日期不能视为正式发布。",
     "reviewed_sources": [
       "https://www.deepseek.com/en/news/",
       "https://api-docs.deepseek.com/zh-cn/news/news260910/"
@@ -1906,21 +2018,19 @@
     "important_minor": false,
     "title_announcement": true,
     "reasons": [
-      "需确认旗舰级或里程碑意义。",
-      "发布日期未核实；需确认官方日期口径。",
-      "新闻仅作发现线索，必须补充官方来源。",
-      "正文未验证或只有目录/仓库信息。"
+      "12/01 是媒体报道日期，并非官方确定的发布日期。",
+      "未核实真实公开可用日期；继续跟踪官方独立发布。"
     ],
-    "release_date": "2026-12-01",
-    "published_at": "2026-12-01T08:00:00+00:00",
-    "date_precision": "timestamp",
-    "date_provenance": "news-rss",
+    "release_date": null,
+    "published_at": null,
+    "date_precision": "unknown",
+    "date_provenance": "unverified-discovery",
     "date_verified": false,
     "id": "ecc8228545615763ad89",
     "official": false,
     "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84SnVnZmI5V2Zpc0J3Z2pLOG1TdS1mR3J4ODU1WkYxS2hndUVhZGxUeTZhWWN1SGJJVjRKd3ZwcEdJYjByQ29YY1NTRDlRaGhiMGFXTkxn?oc=5",
     "source_title": "复现DeepSeek时发现小米MiMo-V3新线索,或已临近发布! - QQ News",
-    "summary": "小米 MiMo 发布 MiMo-V3；具体里程碑意义待审核。",
+    "summary": "MiMo-V3 仅见媒体架构与相关线索，尚无官方发布日或正式上线证据。",
     "first_seen": "2026-10-02T08:24:24+00:00",
     "last_seen": "2026-12-16T12:28:56+00:00",
     "evidence": [
@@ -1961,9 +2071,9 @@
         "checked_at": "2026-12-16T12:28:56+00:00"
       }
     ],
-    "reviewed_at": "2026-12-09T04:47:22+00:00",
+    "reviewed_at": "2026-12-27T02:55:52+00:00",
     "reviewed_by": "RanX",
-    "decision_reason": "HySparse2 为架构研究，不能证明 MiMo-V3 发布；官方模型日志未提供该型号的独立首发证据，保留待核。",
+    "decision_reason": "12/01 是媒体报道日期，并非官方确定的发布日期。",
     "reviewed_sources": [
       "https://mimo.mi.com/docs/zh-CN/updates/model#2026-09-22-mimo-v26-系列发布",
       "https://mimo.xiaomi.com/",

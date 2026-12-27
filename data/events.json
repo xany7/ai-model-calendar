@@ -1460,6 +1460,34 @@
     "status": "confirmed"
   },
   {
+    "id": "f666c9ae13cc1ec6b38d",
+    "vendor": "阶跃星辰",
+    "model": "Step 5",
+    "release_date": "2026-09-20",
+    "published_at": null,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "date_note": "9 月 20 日官方公告及博客确认产品/API 当天可用；12 月 1 日同系列正式发布。无精确时间。",
+    "summary": "阶跃星辰首发旗舰 Step 5 Preview，产品和 API 当日可用；12 月 1 日升级为正式 Step 5，不另记事件。",
+    "source_url": "https://www.stepfun.com/news/step-5-preview",
+    "sources": [
+      "https://www.stepfun.com/news/step-5-preview",
+      "https://www.stepfun.com/step-5-preview/",
+      "https://www.stepfun.com/news/step-5",
+      "https://www.stepfun.com/step-5/"
+    ],
+    "milestone_reason": "官方确认面向专业知识与长程智能体的新一代旗舰；公开可用预览符合首发口径，正式升级合并。",
+    "reviewed_by": "RanX",
+    "created_at": "2026-12-27T02:55:52+00:00",
+    "updated_at": "2026-12-27T02:55:52+00:00",
+    "sequence": 0,
+    "status": "confirmed",
+    "model_aliases": [
+      "Step 5 Preview"
+    ]
+  },
+  {
     "id": "4aa17df9488756fcc680",
     "vendor": "xAI",
     "model": "Grok 4.7",
@@ -1834,5 +1862,33 @@
     "updated_at": "2026-12-12T18:56:38+00:00",
     "sequence": 0,
     "status": "confirmed"
+  },
+  {
+    "id": "16093f65acff1cf03a6f",
+    "vendor": "Anthropic",
+    "model": "Claude Opus 5.6 / Sonnet 5.6",
+    "release_date": "2026-12-21",
+    "published_at": null,
+    "date_precision": "reviewed-date",
+    "date_provenance": "manual-official-review",
+    "date_verified": true,
+    "date_note": "官方正文 Published Dec 21, 2026，Availability 确认两模型；无精确时刻，使用官方公告日。",
+    "summary": "Anthropic 同日发布 Opus 5.6 与 Sonnet 5.6，均已在 Claude 和 API 可用，编程、分析、设计等能力升级。",
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "sources": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://www.anthropic.com/claude/opus",
+      "https://www.anthropic.com/claude/sonnet"
+    ],
+    "milestone_reason": "官方同场发布两款通用模型；Opus 5.6 相较 5.5 明确提升视觉、空间及复杂工作能力，Sonnet 5.6 亦有实质能力升级；合并为一个里程碑。",
+    "reviewed_by": "RanX",
+    "created_at": "2026-12-27T02:55:52+00:00",
+    "updated_at": "2026-12-27T02:55:52+00:00",
+    "sequence": 0,
+    "status": "confirmed",
+    "model_aliases": [
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6"
+    ]
   }
 ]

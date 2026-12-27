@@ -17,8 +17,9 @@ from urllib3.util.retry import Retry
 ROOT = Path(__file__).resolve().parent
 CST = ZoneInfo('Asia/Shanghai')
 PENDING_RECHECK_LIMIT = 3
-VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之暗面 Kimi','智谱 GLM','字节豆包','小米 MiMo','MiniMax']
+VENDORS = ['OpenAI','Anthropic','Google','xAI','DeepSeek','阿里千问','月之暗面 Kimi','智谱 GLM','字节豆包','小米 MiMo','MiniMax','阶跃星辰']
 PATTERNS = {
+ '阶跃星辰': r'\bStep[ -]?\d+(?:\.\d+)*(?:[ -](?:Preview|Pro|Flash))?\b',
  'MiniMax': r'\bMiniMax[ -]M[0-9]+(?![\w.-]|\s+Flash\b)',
  'OpenAI': r'\b(?:GPT[ -]?\d+(?:\.\d+)*(?:[ -](?:Astra|Sol|Codex|Cyber))?|OpenAI\s+o\d+)\b',
  'Anthropic': r'\bClaude\s+(?:(?:Opus|Sonnet|Haiku|Fable|Mythos)\s+)?\d+(?:\.\d+)*\b',
@@ -64,6 +65,7 @@ def identify(title, vendor=None):
  title=clean(title)
  # Match the title only: a competitor in benchmark tables is never a release.
  for v in ([vendor] if vendor else VENDORS):
+  if v=='阶跃星辰' and not vendor and not re.search(r'StepFun|阶跃',title,re.I):continue
   for m in re.finditer(PATTERNS[v], title, re.I):
    # Audience, money and percentage figures are not model versions. Check the
    # whole numeric token so the regex cannot backtrack from 4.19亿 to 4.1.
@@ -303,7 +305,8 @@ def stronger_rejection_evidence(old, result, source, evidence):
 def event_model_keys(events):
  # Published UIDs may predate corrected names; protect both release UID and
  # normalized model identity so the next crawl cannot emit a duplicate.
- return {key for event in events for key in (event['id'],model_key(event['vendor'],event['model']))}
+ return {key for event in events for key in (event['id'],model_key(event['vendor'],event['model']),
+             *(model_key(event['vendor'],alias) for alias in event.get('model_aliases',[])))}
 
 def collect():
  config=read('service.json');
@@ -371,6 +374,12 @@ def collect():
    if unresolved:entry.update(completed=False,pending_rechecks=rechecks)
    if not result:continue
    if result['release_date'] and date.fromisoformat(result['release_date'])<cutoff:continue
+   # A media article's publication time is discovery evidence, not the
+   # model's release time. Keep the original date in evidence, never in the
+   # candidate release fields (the lookback above still uses the source date).
+   if not source['official']:
+    result.update(release_date=None,published_at=None,date_precision='unknown',date_verified=False)
+    result['reasons'].append('媒体报道日期只用于发现，不代表模型发布日期。')
    key=model_key(result['vendor'],result['model'])
    if key in known:entry['completed']=True;stats['duplicates']+=1;continue
    old=by_id.get(key)
@@ -384,7 +393,7 @@ def collect():
    # Keep conflicting official dates for review, never silently overwrite them.
    conflict=old and old.get('release_date') and result['release_date'] and old['release_date']!=result['release_date'] and old.get('official') and source['official'] and old['score']>=75 and result['score']>=75
    candidate={**result,'id':key,'official':source['official'],'source_url':url,'source_title':item['title'][:250],
-              'summary':f"{result['vendor']} 发布 {result['model']}；"+("官方将其定位为新一代或旗舰模型。" if MILESTONE.search(item.get('text','')[:2500]) else '具体里程碑意义待审核。'),
+              'summary':(f"{result['vendor']} 发布 {result['model']}；"+("官方将其定位为新一代或旗舰模型。" if MILESTONE.search(item.get('text','')[:2500]) else '具体里程碑意义待审核。')) if source['official'] else f"媒体提及 {result['vendor']} {result['model']}；是否发布及日期待核实。",
               'first_seen':old['first_seen'] if old else start,'last_seen':start,'evidence':(old.get('evidence',[]) if old else [])}
    # A deferred review remains inspectable when fresh official evidence arrives.
    if old:
