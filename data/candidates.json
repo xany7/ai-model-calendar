@@ -1783,7 +1783,7 @@
     "source_title": "DeepSeek V4.1 Flash official announcement (V4.1 Pro preview)",
     "summary": "DeepSeek V4.1 Pro 已由官方预告，仍无确定发布日期或正式上线证据。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-24T07:28:56+00:00",
+    "last_seen": "2026-12-29T08:23:52+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -1942,18 +1942,6 @@
         "checked_at": "2026-12-04T02:01:53+00:00"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56OHRvWjFLYmo5alprQ2RhdmZtWW5DTEIwSnNQaHlDSUJ2WFFJdUR5MW94V0xqc1ZLaFZDRW5sV3Z6Q0lpNGQyUUpZVjNod3FadGRReVk1SHlNS3lNWXlpbFVsQklYd3FWOGh5YjhxNE1DM2hiNF8xbEppMWY?oc=5",
-        "title": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 - OrcaRouter",
-        "official": false,
-        "source_id": "china-news-discovery",
-        "raw_date": "Wed, 09 Dec 2026 03:40:35 GMT",
-        "date_provenance": "news-rss",
-        "date_verified": false,
-        "sha256": "35de7d5fb6566eb7f30ff28d793326ce1158ad79fdae4edf9cfc932ae7347395",
-        "excerpt": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:有一边是空的 OrcaRouter",
-        "checked_at": "2026-12-09T12:52:07+00:00"
-      },
-      {
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5",
         "title": "国产AI喜事连连:DeepSeek V4.1 Pro真的快了、MiniMax M4意外超强 - 驱动之家",
         "official": false,
@@ -2000,6 +1988,18 @@
         "excerpt": "V4.1 Pro is mentioned as forthcoming, no date given.",
         "checked_at": "2026-12-27T02:55:52+00:00",
         "excerpt_sha256": "4533dfb573a3b471ebc1246f35f6e9fa454191c92bcf465e92931f31f48f58f4"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56OHRvWjFLYmo5alprQ2RhdmZtWW5DTEIwSnNQaHlDSUJ2WFFJdUR5MW94V0xqc1ZLaFZDRW5sV3Z6Q0lpNGQyUUpZVjNod3FadGRReVk1SHlNS3lNWXlpbFVsQklYd3FWOGh5YjhxNE1DM2hiNF8xbEppMWY?oc=5",
+        "title": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:一边是空的 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "5365024b2f55b4360c88473e0f9590ff599b33b4ca1b9179f73801888cbff978",
+        "excerpt": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:一边是空的 OrcaRouter",
+        "checked_at": "2026-12-29T08:23:52+00:00"
       }
     ],
     "reviewed_at": "2026-12-27T02:55:52+00:00",
