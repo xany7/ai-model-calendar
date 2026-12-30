@@ -1783,7 +1783,7 @@
     "source_title": "DeepSeek V4.1 Flash official announcement (V4.1 Pro preview)",
     "summary": "DeepSeek V4.1 Pro 已由官方预告，仍无确定发布日期或正式上线证据。",
     "first_seen": "2026-10-02T08:24:24+00:00",
-    "last_seen": "2026-12-29T08:23:52+00:00",
+    "last_seen": "2026-12-30T07:58:40+00:00",
     "evidence": [
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBURmVmU0pxYjlpZ2xScy1kbmlrQnVfam9DS3FQTVJMTlVra3NDS2VyeXF0R1ltNzNMOGozdFJqWlFhc05QbTNYSTBCVjlXbE1UMUhud2lFVkhwMzJHSjVRUjhWbGRqQ2pzRjBaZ2djRGdCcVNmcGdRXzFBcnFuS3c?oc=5",
@@ -2000,6 +2000,18 @@
         "sha256": "5365024b2f55b4360c88473e0f9590ff599b33b4ca1b9179f73801888cbff978",
         "excerpt": "Muse Ember 1.1 对比 DeepSeek V4.1 Pro:一边是空的 OrcaRouter",
         "checked_at": "2026-12-29T08:23:52+00:00"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rclIxWF9fZEdtN0kzVV84MUlrTEtNMHlocGEzcl9sSDUwX0pJcEc2M0pZd0w0dFEtZDk1aXEzRUtnTjRhSEZydzhGRmYxT2ZfT2dwbXJoa1hZVWo4ZWowM0ZUcXEtb3FEZjREM1dqNzl0dw?oc=5",
+        "title": "DeepSeek V4.1 Pro-1230 泄露:哪些是真的,哪些是一厢情愿 - OrcaRouter",
+        "official": false,
+        "source_id": "china-news-discovery",
+        "raw_date": "Wed, 30 Dec 2026 03:37:44 GMT",
+        "date_provenance": "news-rss",
+        "date_verified": false,
+        "sha256": "0937fd1100aa81e22b9e53dd2099510b59afd45fffe4c6c054624f5d87cb7968",
+        "excerpt": "DeepSeek V4.1 Pro-1230 泄露:哪些是真的,哪些是一厢情愿 OrcaRouter",
+        "checked_at": "2026-12-30T07:58:40+00:00"
       }
     ],
     "reviewed_at": "2026-12-27T02:55:52+00:00",
