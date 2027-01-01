@@ -1890,5 +1890,27 @@
       "Claude Opus 5.6",
       "Claude Sonnet 5.6"
     ]
+  },
+  {
+    "id": "cc2d5d1a9ca7dfd76bb2",
+    "vendor": "xAI",
+    "model": "Grok 5",
+    "release_date": "2026-12-31",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "official-article",
+    "date_verified": true,
+    "date_note": "官方仅标日期，按公告标注日记录；无法确定准确的北京时间跨日。",
+    "summary": "xAI 发布 Grok 5；官方将其定位为新一代或旗舰模型。",
+    "source_url": "https://spacexsi.com/news/grok-5",
+    "sources": [
+      "https://spacexsi.com/news/grok-5"
+    ],
+    "milestone_reason": "官方明确宣告的新一代/旗舰模型；规则分 100",
+    "reviewed_by": "rules-v2-date-only",
+    "created_at": "2027-01-01T08:28:46+00:00",
+    "updated_at": "2027-01-01T08:28:46+00:00",
+    "sequence": 0,
+    "status": "confirmed"
   }
 ]

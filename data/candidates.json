@@ -1,5 +1,40 @@
 [
   {
+    "status": "approved",
+    "model": "Grok 5",
+    "vendor": "xAI",
+    "score": 100,
+    "important_minor": false,
+    "title_announcement": true,
+    "reasons": [],
+    "release_date": "2026-12-31",
+    "published_at": null,
+    "date_precision": "official-date-only",
+    "date_provenance": "official-article",
+    "date_verified": true,
+    "id": "cc2d5d1a9ca7dfd76bb2",
+    "official": true,
+    "source_url": "https://spacexsi.com/news/grok-5",
+    "source_title": "Introducing Grok 5",
+    "summary": "xAI 发布 Grok 5；官方将其定位为新一代或旗舰模型。",
+    "first_seen": "2027-01-01T08:28:46+00:00",
+    "last_seen": "2027-01-01T08:28:46+00:00",
+    "evidence": [
+      {
+        "url": "https://spacexsi.com/news/grok-5",
+        "title": "Introducing Grok 5",
+        "official": true,
+        "source_id": "xai-news",
+        "raw_date": "2026-12-31T00:00:00Z",
+        "date_provenance": "official-article",
+        "date_verified": true,
+        "sha256": "dd2d35766dece12096fb224ccf0e5b1e2941c9e29e6ba12f1113651590b61a44",
+        "excerpt": "Introducing Grok 5 | SpaceX Super Intelligence Request beta We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. Cost Tokens Steps A scatter and line chart comparing Opus 5.6, Grok 5 Beta, Grok 4.7, GPT-6.3 Astra, GPT-6.2 Sol, Haiku 5.5, Gemini Neon, Muse Ember 1.1, and Mu",
+        "checked_at": "2027-01-01T08:28:46+00:00"
+      }
+    ]
+  },
+  {
     "id": "6101ff2be91ebeaab65a",
     "status": "pending",
     "model": "Seed 2.2 Turbo",

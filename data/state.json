@@ -1986,9 +1986,9 @@
     "checked_at": "2026-12-06T08:55:51+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wR2s4bDZDMWxjaEpLMkFfN2FwVDMzaHhZV0kyMkc3ZWJ1dmMxejR5V0FTNTZhaGRCTzJBWER5NFNEbnNqMnpuVUd5X0I?oc=5": {
-    "fingerprint": "09ea38e295e430c5520940c2fc4bcde05dffd487eb1bf74859394d519e0c5dd9",
+    "fingerprint": "9cecad6c23f9b140ecdcfb9e23d8b89875c6d14ef13cb77dea8f115ceeb27457",
     "completed": true,
-    "checked_at": "2026-12-06T08:55:51+00:00"
+    "checked_at": "2027-01-01T08:28:46+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMia0FVX3lxTE9sYkZEcDdBR1lsdElUbXJUcERKVlB0djBtdXRiT2NDaEpvdDhUTzN3T21vU09aWTQ5T3psTFlkeWR0aUNNTjl3RGR0WGFWZEdScFNLLVdid19tUUVpOElFWjdIMHJFOVpsSFZn?oc=5": {
     "fingerprint": "1230ce8e386d84db729a8dead4c6c94ab7f03b2fa14117285845b1680d1becd5",
@@ -2131,9 +2131,9 @@
     "checked_at": "2026-12-12T15:38:30+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HYWIzSjgzMzZ2WUJ6MS1lTzExTW5FSVpfTDAtNzRaUnJBR25UZGxSSDA5ZDA1WTNhUlJkaS03SDZoNUJ2VlJXU2FpU2V6MURjNDQwallVdVU?oc=5": {
-    "fingerprint": "69d3e954e689ce7140f7d1598964a55bf866d9a669dc2bf0c229e25c6874ec61",
+    "fingerprint": "c65587bfba3aabbe04c07c37f618a741c4ba2d0aec5de2427a5038404c8d3c48",
     "completed": true,
-    "checked_at": "2026-12-14T15:45:22+00:00"
+    "checked_at": "2027-01-01T08:28:46+00:00"
   },
   "china-news-discovery|https://news.google.com/rss/articles/CBMieEFVX3lxTFBMOFNvMEdxV3VsUVFpLWZHbjNrWkZKZTNJaWJPOWs3aVIwWnRnNWtERXNuSThDRTMta2JYWTR3YlhrMnhEMWU3OEp1V1B1Y05NTWdUTF8zd3dvVjdsLTNuZG5wM2dzNndGWHZ2UXBvc3V6T1V4cHdoeA?oc=5": {
     "fingerprint": "0a39e2626b3f8b2cf660a632f069c809d8a6b43e34941a2d6717f600a067b691",
@@ -2384,5 +2384,11 @@
     "fingerprint": "9e2be2226d4a4b058aaf1bdb9195a3709a51b5bb4bb86e795f778b478d348740",
     "completed": true,
     "checked_at": "2026-12-30T07:58:40+00:00"
+  },
+  "xai-news|https://spacexsi.com/news/grok-5": {
+    "fingerprint": "fc61f43e3bdae52c51a86edf034de0df0822695e444060b8581b56d5f14caa9e",
+    "completed": true,
+    "checked_at": "2027-01-01T08:28:46+00:00",
+    "pending_rechecks": 0
   }
 }
